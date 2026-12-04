@@ -26,10 +26,10 @@ window 0 1 W
 window 0 2 W
 window 6 4 S
 kitchen 4 0 3 1
-rules wall line sides view entry doors reach chi cook light table loose sofa rug tv cosy
+rules wall line sides view entry doors reach chi cook light table loose sofa rug tv
 picker loveseat, smallrug, roundrug, runner, plant, lamp, tv
 start bed 1 3 1, table 0 3 1, sofa 3 2 0, rug 3 1 3, chest 4 4 2, unit 6 2 1
-answer tv 4 2 0, bed 1 0 0, table 0 0 0, sofa 3 4 2, rug 0 0 0, chest 1 4 0, unit 6 2 1
+answer tv 1 4 2, bed 4 2 1, table 6 4 0, sofa 0 2 0, rug 2 1 1, chest 0 0 0, unit 0 1 0
 
 day 2026-11-21
 room day-2026-11-21
@@ -82,7 +82,7 @@ answer bed 1 0 0, wardrobe 4 0 1, table 0 0 0
 
 day 2026-11-24
 room day-2026-11-24
-name The Bedsit
+name The Little Bedsit
 size 6 8
 bathroom 4 0 2 2
 door 3 0 E
@@ -149,7 +149,7 @@ wall 5 0 W
 rules rooms wall toilet line sides view entry doors standing reach chi cook light table loose open sofa tv rug cosy
 picker loveseat, smallrug, roundrug, runner, lamp, plant, shelf, bookcase, chest, unit
 start bed 3 5 0, table 8 1 0, wardrobe 6 4 0, sofa 0 3 0, tv 2 8 3, rug 0 6 3
-answer bed 5 0 0, wardrobe 5 3 3, sofa 0 9 2, tv 0 3 0, table 7 0 0, rug 0 5 1
+answer bed 6 0 0, table 5 0 0, wardrobe 8 4 1, sofa 4 2 1, tv 0 3 3, rug 5 0 0
 
 day 2026-11-27
 room day-2026-11-27
@@ -182,7 +182,7 @@ wall 5 0 W
 rules rooms wall toilet line sides view entry doors standing reach chi cook light table loose open sofa tv rug cosy
 picker loveseat, smallrug, roundrug, runner, lamp, plant, shelf, bookcase, chest, unit
 start bed 2 2 0, table 8 0 3, wardrobe 5 5 0, sofa 2 1 0, tv 1 5 3, rug 6 0 1
-answer bed 5 0 0, wardrobe 8 2 1, sofa 1 7 2, tv 1 2 0, table 4 0 0, rug 1 3 1
+answer unit 0 2 0, bed 6 0 0, table 5 0 0, wardrobe 6 5 1, sofa 0 3 0, tv 1 7 2, rug 5 0 0
 
 day 2026-11-28
 room day-2026-11-28
@@ -225,7 +225,7 @@ wall 5 9 W
 rules rooms wall toilet line sides view entry doors standing reach chi cook light table loose open sofa tv rug cosy seat desklight apart
 picker loveseat, smallrug, roundrug, runner, lamp, plant, shelf, bookcase, chest
 start bed 1 7 1, table 4 0 2, wardrobe 0 0 0, sofa 3 2 1, tv 0 1 2, rug 0 4 1, unit 7 4 3, desk 0 2 2
-answer bed 7 4 1, wardrobe 0 0 0, desk 8 8 0, unit 0 2 0, sofa 0 3 0, tv 0 5 2, table 9 3 0, rug 0 3 1
+answer bed 7 4 1, table 9 3 0, wardrobe 5 4 3, sofa 4 5 1, tv 0 6 3, rug 0 5 0, unit 0 0 0, desk 8 8 0
 
 day 2026-11-29
 room day-2026-11-29
@@ -265,7 +265,7 @@ wall 4 0 E
 rules rooms wall toilet line sides view entry doors standing reach chi cook light table loose open sofa tv rug cosy mirror
 picker loveseat, smallrug, roundrug, runner, lamp, plant, shelf, bookcase, chest
 start bed 5 3 0, table 6 7 3, wardrobe 7 7 0, sofa 7 1 1, tv 2 0 3, rug 6 4 2, unit 7 6 2, mirror 0 1 3
-answer bed 0 1 3, wardrobe 4 2 1, unit 5 2 0, sofa 5 3 0, tv 5 5 2, table 0 0 0, mirror 4 0 1, rug 0 0 1
+answer bed 0 1 3, table 0 0 0, wardrobe 4 4 1, sofa 7 3 0, tv 8 7 2, rug 0 0 1, unit 7 2 0, mirror 4 0 1
 
 day 2026-11-30
 room day-2026-11-30
@@ -273,7 +273,7 @@ name Number Nine
 size 10 10
 bathroom 7 0 3 3
 door 6 0 N in
-door 6 0 E
+door 6 2 E
 door 4 1 E
 door 5 3 N
 window 9 6 E
@@ -306,7 +306,7 @@ wall 5 9 W
 rules rooms wall toilet line sides view entry doors standing reach chi light table loose open sofa tv rug cosy
 picker loveseat, smallrug, roundrug, runner, lamp, plant, shelf, bookcase, chest
 start bed 2 3 2, table 6 1 3, wardrobe 0 2 3, sofa 2 6 0, tv 2 8 3, rug 1 7 2, unit 5 7 1
-answer bed 7 4 1, wardrobe 4 4 1, unit 0 0 0, sofa 0 1 0, tv 0 3 2, table 9 3 0, rug 0 1 1
+answer bed 7 4 1, table 9 3 0, wardrobe 5 9 2, sofa 4 4 1, tv 0 4 3, rug 0 4 0, unit 1 0 0
 
 day 2026-12-01
 room day-2026-12-01
@@ -314,9 +314,9 @@ name The Pied-à-Terre
 size 10 9
 bathroom 0 0 2 3
 door 2 0 N in
-door 2 0 W
+door 2 2 W
 door 5 2 W
-door 2 3 N
+door 4 4 E
 window 0 8 S
 window 9 4 E
 window 9 5 E
@@ -328,6 +328,7 @@ bedroom 0 3 5 6
 wall 4 0 E
 wall 4 1 E
 wall 4 2 E
+wall 1 2 S
 wall 2 2 S
 wall 3 2 S
 wall 4 2 S
@@ -340,7 +341,7 @@ wall 4 8 E
 rules rooms wall toilet line sides view entry doors standing reach chi cook light table loose open sofa tv rug cosy
 picker loveseat, smallrug, roundrug, runner, lamp, plant, shelf, bookcase, chest, unit
 start bed 8 0 2, table 3 3 1, wardrobe 3 5 0, sofa 6 4 0, tv 0 7 1, rug 6 0 1
-answer bed 3 6 2, wardrobe 3 0 0, sofa 6 0 0, tv 6 2 2, table 2 8 0, rug 6 0 1
+answer unit 6 3 0, bed 1 6 2, table 0 8 0, wardrobe 3 0 0, sofa 6 2 2, tv 6 0 0, rug 0 4 0
 
 day 2026-12-02
 room day-2026-12-02
@@ -379,7 +380,7 @@ wall 7 7 W
 rules rooms wall toilet line sides view entry doors standing reach chi light table loose open sofa tv rug cosy
 picker loveseat, smallrug, roundrug, runner, lamp, plant, shelf, bookcase, chest
 start bed 3 1 2, table 2 5 3, wardrobe 1 4 2, sofa 4 5 3, tv 4 0 2, rug 4 1 1, unit 0 0 3
-answer bed 7 4 0, wardrobe 0 0 0, unit 3 0 0, sofa 0 5 2, tv 0 2 0, table 6 4 0, rug 0 1 1
+answer bed 8 4 0, table 7 4 0, wardrobe 8 2 1, sofa 0 1 0, tv 0 5 2, rug 7 4 0, unit 0 0 0
 
 day 2026-12-03
 room day-2026-12-03
@@ -389,7 +390,7 @@ bathroom 8 0 3 4
 door 6 0 N in
 door 7 1 E
 door 5 3 E
-door 5 4 E
+door 5 6 E
 window 8 8 S
 window 7 8 S
 window 6 8 S
@@ -416,1304 +417,3662 @@ wall 6 8 W
 rules rooms wall toilet line sides view entry doors standing reach chi cook light table loose open sofa tv rug cosy seat desklight apart
 picker loveseat, smallrug, roundrug, runner, lamp, plant, shelf, bookcase, chest, unit
 start bed 1 6 3, table 7 6 0, wardrobe 4 4 3, sofa 0 5 3, tv 3 2 1, rug 3 0 3, desk 9 7 2
-answer bed 8 5 1, wardrobe 0 0 0, desk 2 0 2, sofa 0 4 3, tv 2 4 1, table 10 4 0, rug 0 4 0
+answer unit 0 2 0, bed 7 4 0, table 6 4 0, wardrobe 7 2 1, sofa 0 3 0, tv 0 8 2, rug 6 4 0, desk 0 0 2
 
 day 2026-12-04
 room day-2026-12-04
 name The Warehouse Flat
-size 10 9
-outside 0 0 2 2
-bathroom 8 0 2 3
-door 7 0 N in
-door 7 0 E
-door 5 1 E
-door 6 3 N
-window 8 8 S
-window 9 7 E
-window 4 8 S
-window 3 8 S
-window 0 7 W
-window 4 0 N
-toilet 9 0 N
-basin 8 0 N
-kitchen 0 8 3 1
-bedroom 6 3 4 6
-wall 6 0 W
-wall 6 1 W
-wall 6 2 W
-wall 7 2 S
-wall 6 2 S
-wall 6 3 W
-wall 6 4 W
-wall 6 5 W
-wall 6 6 W
-wall 6 7 W
+size 11 11
+outside 5 1 1 1
+outside 4 1 1 1
+outside 3 1 1 1
+outside 2 1 1 1
+outside 1 1 1 1
+outside 0 1 1 1
+outside 10 0 1 1
+outside 9 0 1 1
+outside 8 0 1 1
+outside 7 0 1 1
+outside 6 0 1 1
+outside 5 0 1 1
+outside 4 0 1 1
+outside 3 0 1 1
+outside 2 0 1 1
+outside 1 0 1 1
+outside 0 0 1 1
+bathroom 9 7 1 1
+bathroom 8 7 1 1
+bathroom 7 7 1 1
+bathroom 9 6 1 1
+bathroom 8 6 1 1
+bathroom 7 6 1 1
+door 6 8 N
+door 7 1 W
+door 5 3 E
+door 5 8 E
+door 6 6 E
+door 6 1 W in
+window 9 10 S
+window 8 10 S
+window 7 10 S
+window 10 9 E
+window 10 8 E
+window 0 8 W
+window 0 10 W
+window 0 9 W
+window 8 1 N
+window 7 1 N
+window 4 2 N
+window 3 2 N
+window 0 2 W
+toilet 9 7 S
+basin 8 7 S
+shower 8 6
+kitchen 3 10 2 1
+bedroom 10 7 1 1
+bedroom 10 6 1 1
+bedroom 10 5 1 1
+bedroom 9 5 1 1
+bedroom 8 5 1 1
+bedroom 7 5 1 1
+bedroom 10 4 1 1
+bedroom 9 4 1 1
+bedroom 8 4 1 1
+bedroom 7 4 1 1
+bedroom 10 3 1 1
+bedroom 9 3 1 1
+bedroom 8 3 1 1
+bedroom 7 3 1 1
+bedroom 10 2 1 1
+bedroom 9 2 1 1
+bedroom 8 2 1 1
+bedroom 7 2 1 1
+bedroom 10 1 1 1
+bedroom 9 1 1 1
+bedroom 8 1 1 1
+bedroom 7 1 1 1
+wall 6 10 W
+wall 6 9 W
+wall 10 8 N
 wall 6 8 W
-rules rooms wall toilet line sides view entry doors standing reach chi cook light table loose open sofa tv rug cosy mirror
-picker loveseat, smallrug, roundrug, runner, lamp, plant, shelf, chest, unit
-start bed 3 5 2, table 2 3 3, wardrobe 0 6 3, sofa 7 4 0, tv 1 3 1, rug 2 3 1, bookcase 1 6 3, mirror 5 7 1
-answer bed 7 4 1, wardrobe 2 0 0, bookcase 0 2 0, sofa 5 4 1, tv 0 4 3, table 9 3 0, mirror 5 2 1, rug 1 4 0
+wall 6 8 N
+wall 5 8 N
+wall 4 8 N
+wall 3 8 N
+wall 2 8 N
+wall 1 8 N
+wall 0 8 N
+wall 6 7 W
+wall 6 6 W
+wall 7 5 W
+wall 6 5 W
+wall 7 4 W
+wall 6 4 W
+wall 7 3 W
+wall 6 3 W
+wall 7 2 W
+wall 6 2 W
+wall 7 1 W
+rules needs rooms wall toilet line sides view entry doors standing reach chi dining cook light table loose open sofa tv rug cosy
+picker bed, table, wardrobe, sofa, tv, rug, dining, bookcase, unit, loveseat, smallrug, roundrug, runner, lamp, plant, shelf, chest, armchair, coffee
+needs sleep 2 sit 3 store 2 eat 1
+start 
+answer bed 8 2 1, wardrobe 7 5 2, bookcase 0 3 0, unit 0 2 0, sofa 5 4 1, tv 0 4 3, dining 2 6 0, table 10 1 0, rug 1 4 0
 
 day 2026-12-05
 room day-2026-12-05
 name The Chapel Conversion
-size 10 8
-bathroom 0 0 3 4
-door 3 0 N in
-door 3 1 W
-door 5 1 W
-door 5 6 W
-window 3 7 S
-window 4 7 S
-window 0 5 W
-window 0 6 W
-window 0 7 W
+size 10 12
+outside 6 11 1 1
+outside 3 1 1 1
+outside 2 1 1 1
+outside 1 1 1 1
+outside 0 1 1 1
+outside 9 0 1 1
+outside 6 0 1 1
+outside 5 0 1 1
+outside 4 0 1 1
+outside 3 0 1 1
+outside 2 0 1 1
+outside 1 0 1 1
+outside 0 0 1 1
+bathroom 7 8 1 1
+bathroom 6 8 1 1
+bathroom 5 8 1 1
+bathroom 7 7 1 1
+bathroom 6 7 1 1
+bathroom 5 7 1 1
+door 4 9 N
+door 5 4 W
+door 3 5 E
+door 3 9 E
+door 4 7 E
+door 4 1 W in
+window 8 0 N
+window 8 0 E
+window 7 0 W
+window 7 0 N
+window 5 11 S
+window 4 11 S
+window 0 11 S
+window 3 11 S
 window 9 4 E
-window 9 5 E
-window 9 1 E
-toilet 0 0 N
-basin 1 0 N
-shower 2 3
-bedroom 0 4 5 4
-wall 4 0 E
-wall 4 1 E
-wall 4 2 E
-wall 4 3 E
-wall 3 3 S
-wall 4 3 S
-wall 4 4 E
-wall 4 5 E
-wall 4 6 E
-wall 4 7 E
-rules rooms wall toilet line sides view entry doors standing reach chi light table loose open sofa tv rug cosy seat desklight apart
-picker loveseat, smallrug, roundrug, runner, lamp, plant, shelf, bookcase, chest, unit
-start bed 6 1 3, table 5 5 0, wardrobe 2 4 0, sofa 6 0 2, tv 9 4 3, rug 5 2 1, desk 0 5 1
-answer bed 1 4 0, wardrobe 8 0 0, desk 6 0 2, sofa 5 7 2, tv 6 3 0, table 0 4 0, rug 0 4 0
+window 9 7 E
+window 9 6 E
+window 0 2 N
+toilet 7 8 S
+basin 6 8 S
+shower 6 7
+kitchen 1 11 2 1
+bedroom 9 8 1 1
+bedroom 8 8 1 1
+bedroom 9 7 1 1
+bedroom 8 7 1 1
+bedroom 9 6 1 1
+bedroom 8 6 1 1
+bedroom 7 6 1 1
+bedroom 6 6 1 1
+bedroom 5 6 1 1
+bedroom 9 5 1 1
+bedroom 8 5 1 1
+bedroom 7 5 1 1
+bedroom 6 5 1 1
+bedroom 5 5 1 1
+bedroom 9 4 1 1
+bedroom 8 4 1 1
+bedroom 7 4 1 1
+bedroom 6 4 1 1
+bedroom 5 4 1 1
+bedroom 9 3 1 1
+bedroom 8 3 1 1
+bedroom 7 3 1 1
+bedroom 6 3 1 1
+bedroom 5 3 1 1
+bedroom 9 2 1 1
+bedroom 8 2 1 1
+bedroom 7 2 1 1
+bedroom 6 2 1 1
+bedroom 5 2 1 1
+bedroom 9 1 1 1
+bedroom 8 1 1 1
+bedroom 7 1 1 1
+bedroom 6 1 1 1
+bedroom 5 1 1 1
+bedroom 8 0 1 1
+bedroom 7 0 1 1
+wall 4 11 W
+wall 4 10 W
+wall 9 9 N
+wall 8 9 N
+wall 4 9 W
+wall 4 9 N
+wall 4 8 W
+wall 3 8 N
+wall 2 8 N
+wall 1 8 N
+wall 0 8 N
+wall 4 7 W
+wall 5 6 W
+wall 4 6 W
+wall 5 5 W
+wall 4 5 W
+wall 5 4 W
+wall 4 4 W
+wall 5 3 W
+wall 4 3 W
+wall 5 2 W
+wall 4 2 W
+wall 5 1 W
+rules needs rooms wall toilet line sides view entry doors standing reach chi dining cook light table loose open sofa tv rug cosy plant
+picker bed, table, wardrobe, sofa, tv, rug, dining, coffee, plant, loveseat, smallrug, roundrug, runner, lamp, shelf, bookcase, chest, unit, armchair
+needs sleep 2 sit 3 store 2 eat 1
+start 
+answer bed 7 2 1, wardrobe 5 6 2, sofa 1 2 0, tv 1 7 2, dining 0 4 0, coffee 6 2 1, table 9 1 0, plant 7 0 0, rug 6 1 1
 
 day 2026-12-06
 room day-2026-12-06
 name The Station House
-size 9 8
-bathroom 6 0 3 4
-door 5 0 N in
-door 5 2 E
-door 3 3 E
-door 3 5 E
-window 8 7 E
-window 6 7 S
-window 0 3 W
-window 0 4 W
-window 0 5 W
-window 0 0 W
-window 0 1 W
-window 0 2 W
-toilet 8 0 N
-basin 7 0 N
-shower 6 3
-bedroom 4 4 5 4
-wall 4 0 W
-wall 4 1 W
-wall 4 2 W
-wall 4 3 W
-wall 5 3 S
-wall 4 3 S
-wall 4 4 W
-wall 4 5 W
-wall 4 6 W
-wall 4 7 W
-rules rooms wall toilet line sides view entry doors standing reach chi light table loose open sofa tv rug cosy
-picker loveseat, smallrug, roundrug, runner, lamp, plant, shelf, bookcase, chest, unit
-start bed 1 6 3, table 0 1 1, wardrobe 4 2 1, sofa 7 4 3, tv 6 5 3, rug 0 1 0
-answer bed 6 5 1, wardrobe 2 0 0, sofa 0 7 2, tv 0 2 0, table 8 4 0, rug 0 3 1
+size 12 11
+outside 4 0 1 1
+outside 7 9 1 1
+outside 8 9 1 1
+outside 9 9 1 1
+outside 10 9 1 1
+outside 11 9 1 1
+outside 2 10 1 1
+outside 3 10 1 1
+outside 4 10 1 1
+outside 5 10 1 1
+outside 6 10 1 1
+outside 7 10 1 1
+outside 8 10 1 1
+outside 9 10 1 1
+outside 10 10 1 1
+outside 11 10 1 1
+bathroom 3 3 1 1
+bathroom 4 3 1 1
+bathroom 3 4 1 1
+bathroom 4 4 1 1
+door 6 2 S
+door 4 5 E
+door 7 6 W
+door 7 1 W
+door 5 3 W
+door 5 9 S in
+window 0 10 S
+window 0 10 W
+window 1 10 E
+window 1 10 S
+window 5 0 N
+window 6 0 N
+window 3 0 E
+window 11 2 E
+window 4 9 S
+window 0 6 W
+window 8 8 S
+window 9 8 S
+toilet 3 3 N
+basin 3 4 S
+bedroom 0 3 1 1
+bedroom 1 3 1 1
+bedroom 2 3 1 1
+bedroom 0 4 1 1
+bedroom 1 4 1 1
+bedroom 2 4 1 1
+bedroom 0 5 1 1
+bedroom 1 5 1 1
+bedroom 2 5 1 1
+bedroom 3 5 1 1
+bedroom 4 5 1 1
+bedroom 0 6 1 1
+bedroom 1 6 1 1
+bedroom 2 6 1 1
+bedroom 3 6 1 1
+bedroom 4 6 1 1
+bedroom 0 7 1 1
+bedroom 1 7 1 1
+bedroom 2 7 1 1
+bedroom 3 7 1 1
+bedroom 4 7 1 1
+bedroom 0 8 1 1
+bedroom 1 8 1 1
+bedroom 2 8 1 1
+bedroom 3 8 1 1
+bedroom 4 8 1 1
+bedroom 0 9 1 1
+bedroom 1 9 1 1
+bedroom 2 9 1 1
+bedroom 3 9 1 1
+bedroom 4 9 1 1
+bedroom 0 10 1 1
+bedroom 1 10 1 1
+wall 6 0 E
+wall 6 1 E
+wall 0 2 S
+wall 1 2 S
+wall 2 2 S
+wall 5 2 S
+wall 6 2 E
+wall 6 2 S
+wall 6 3 E
+wall 7 3 S
+wall 8 3 S
+wall 9 3 S
+wall 10 3 S
+wall 11 3 S
+wall 6 4 E
+wall 4 5 E
+wall 6 5 E
+wall 4 6 E
+wall 6 6 E
+wall 4 7 E
+wall 6 7 E
+wall 4 8 E
+wall 6 8 E
+wall 4 9 E
+rules needs rooms wall toilet line sides view entry doors standing reach chi dining light table loose open sofa tv rug cosy
+picker bed, table, wardrobe, sofa, tv, rug, dining, chest, loveseat, smallrug, roundrug, runner, lamp, plant, shelf, bookcase, unit, armchair, coffee
+needs sleep 2 sit 3 store 2 eat 1
+start 
+answer bed 0 7 3, chest 0 0 0, wardrobe 0 3 0, sofa 8 0 0, tv 8 3 2, dining 8 4 0, table 0 6 0, rug 8 0 1
 
 day 2026-12-07
 room day-2026-12-07
 name Flat 12
-size 10 9
-bathroom 8 0 2 3
-door 7 0 N in
-door 7 1 E
-door 5 2 E
-door 6 3 N
-window 9 8 S
+size 11 10
+outside 4 8 1 1
+outside 3 8 1 1
+outside 2 8 1 1
+outside 1 8 1 1
+outside 0 8 1 1
+outside 8 9 1 1
+outside 7 9 1 1
+outside 6 9 1 1
+outside 5 9 1 1
+outside 4 9 1 1
+outside 3 9 1 1
+outside 2 9 1 1
+outside 1 9 1 1
+outside 0 9 1 1
+bathroom 8 3 1 1
+bathroom 7 3 1 1
+bathroom 8 4 1 1
+bathroom 7 4 1 1
+door 5 2 S
+door 7 8 W
+door 4 7 E
+door 4 1 E
+door 6 3 E
+door 5 8 S in
+window 10 9 S
+window 10 9 E
+window 9 9 W
+window 9 9 S
+window 9 0 N
+window 8 0 N
+window 3 0 N
+window 0 1 W
 window 0 2 W
-window 0 3 W
-window 5 8 S
-toilet 9 0 N
-basin 8 0 N
-kitchen 3 0 2 1
-bedroom 6 3 4 6
-wall 6 0 W
-wall 6 1 W
-wall 6 2 W
-wall 7 2 S
+window 10 3 E
+window 10 4 E
+window 10 5 E
+window 2 7 S
+window 1 7 S
+window 0 7 S
+window 0 7 W
+toilet 8 3 N
+basin 8 4 S
+kitchen 0 0 3 1
+bedroom 10 3 1 1
+bedroom 9 3 1 1
+bedroom 10 4 1 1
+bedroom 9 4 1 1
+bedroom 10 5 1 1
+bedroom 9 5 1 1
+bedroom 8 5 1 1
+bedroom 7 5 1 1
+bedroom 10 6 1 1
+bedroom 9 6 1 1
+bedroom 8 6 1 1
+bedroom 7 6 1 1
+bedroom 10 7 1 1
+bedroom 9 7 1 1
+bedroom 8 7 1 1
+bedroom 7 7 1 1
+bedroom 10 8 1 1
+bedroom 9 8 1 1
+bedroom 8 8 1 1
+bedroom 7 8 1 1
+bedroom 10 9 1 1
+bedroom 9 9 1 1
+wall 5 0 W
+wall 5 1 W
+wall 10 2 S
+wall 9 2 S
 wall 6 2 S
-wall 6 3 W
-wall 6 4 W
-wall 6 5 W
-wall 6 6 W
-wall 6 7 W
-wall 6 8 W
-rules rooms wall toilet line sides view entry doors standing reach chi cook light table loose open sofa tv rug cosy
-picker loveseat, smallrug, roundrug, runner, lamp, plant, shelf, bookcase, chest, unit
-start bed 1 3 2, table 7 8 2, wardrobe 8 6 2, sofa 6 0 1, tv 3 5 2, rug 1 2 0
-answer bed 7 4 1, wardrobe 0 0 0, sofa 5 4 1, tv 0 4 3, table 9 3 0, rug 1 4 0
+wall 5 2 W
+wall 5 2 S
+wall 5 3 W
+wall 4 3 S
+wall 3 3 S
+wall 2 3 S
+wall 1 3 S
+wall 0 3 S
+wall 5 4 W
+wall 7 5 W
+wall 5 5 W
+wall 7 6 W
+wall 5 6 W
+wall 7 7 W
+wall 5 7 W
+wall 7 8 W
+rules needs rooms wall toilet line sides view entry doors standing reach chi dining cook light table loose open sofa tv rug cosy
+picker bed, table, wardrobe, sofa, tv, rug, dining, chest, coffee, loveseat, smallrug, roundrug, runner, lamp, plant, shelf, bookcase, unit, armchair
+needs sleep 2 sit 3 store 2 eat 1
+start 
+answer bed 8 6 1, chest 5 0 0, wardrobe 6 4 1, sofa 0 4 3, tv 4 4 1, dining 8 0 0, coffee 0 3 0, table 10 5 0, rug 0 4 0
 
 day 2026-12-08
 room day-2026-12-08
 name The Corner Shop Flat
-size 11 9
-bathroom 0 5 2 4
-door 2 8 S in
-door 2 7 W
-door 4 8 W
-door 3 4 S
-window 0 1 W
-window 0 0 W
-window 0 3 W
-window 0 2 W
-window 4 8 S
-window 4 0 N
-window 10 1 E
-toilet 0 8 S
-basin 1 8 S
-shower 1 5
-bedroom 0 0 4 5
-wall 3 8 E
-wall 3 7 E
+size 12 12
+outside 0 0 1 1
+outside 1 0 1 1
+outside 2 0 1 1
+outside 3 0 1 1
+outside 4 0 1 1
+outside 5 0 1 1
+outside 6 0 1 1
+outside 7 0 1 1
+outside 8 0 1 1
+outside 9 0 1 1
+outside 10 0 1 1
+outside 11 0 1 1
+bathroom 2 8 1 1
+bathroom 3 8 1 1
+bathroom 2 7 1 1
+bathroom 3 7 1 1
+door 5 9 N
+door 3 1 E
+door 6 8 W
+door 6 10 W
+door 4 7 W
+door 5 1 N in
+window 0 10 W
+window 2 11 S
+window 3 11 S
+window 4 11 S
+window 11 11 E
+window 0 6 W
+window 0 5 W
+window 0 1 N
+window 1 1 N
+window 2 1 N
+window 9 1 N
+window 10 1 N
+window 11 1 N
+window 7 1 N
+window 8 1 N
+toilet 2 8 S
+basin 3 8 S
+bedroom 0 8 1 1
+bedroom 1 8 1 1
+bedroom 0 7 1 1
+bedroom 1 7 1 1
+bedroom 0 6 1 1
+bedroom 1 6 1 1
+bedroom 2 6 1 1
+bedroom 3 6 1 1
+bedroom 0 5 1 1
+bedroom 1 5 1 1
+bedroom 2 5 1 1
+bedroom 3 5 1 1
+bedroom 0 4 1 1
+bedroom 1 4 1 1
+bedroom 2 4 1 1
+bedroom 3 4 1 1
+bedroom 0 3 1 1
+bedroom 1 3 1 1
+bedroom 2 3 1 1
+bedroom 3 3 1 1
+bedroom 0 2 1 1
+bedroom 1 2 1 1
+bedroom 2 2 1 1
+bedroom 3 2 1 1
+bedroom 0 1 1 1
+bedroom 1 1 1 1
+bedroom 2 1 1 1
+bedroom 3 1 1 1
+wall 5 11 E
+wall 5 10 E
+wall 0 9 N
+wall 1 9 N
+wall 4 9 N
+wall 5 9 E
+wall 5 9 N
+wall 6 9 N
+wall 7 9 N
+wall 8 9 N
+wall 9 9 N
+wall 10 9 N
+wall 11 9 N
+wall 5 8 E
+wall 5 7 E
 wall 3 6 E
+wall 5 6 E
 wall 3 5 E
-wall 2 5 N
-wall 3 5 N
+wall 5 5 E
 wall 3 4 E
+wall 5 4 E
 wall 3 3 E
+wall 5 3 E
 wall 3 2 E
+wall 5 2 E
 wall 3 1 E
-wall 3 0 E
-rules rooms wall toilet line sides view entry doors standing reach chi light table loose open sofa tv rug cosy mirror plant
-picker loveseat, smallrug, roundrug, runner, lamp, shelf, bookcase, chest, unit
-start bed 7 1 2, table 10 6 0, wardrobe 5 0 1, sofa 8 6 3, tv 3 5 3, rug 7 4 0, mirror 3 3 0, plant 6 8 1
-answer bed 1 0 0, wardrobe 5 0 0, sofa 7 0 0, tv 7 2 2, table 0 0 0, plant 4 0 0, mirror 10 0 0, rug 0 0 0
+wall 5 1 E
+rules needs rooms wall toilet line sides view entry doors standing reach chi dining light table loose open sofa tv rug cosy
+picker bed, table, wardrobe, sofa, tv, rug, dining, chest, loveseat, smallrug, roundrug, runner, lamp, plant, shelf, bookcase, unit, armchair, coffee
+needs sleep 2 sit 3 store 2 eat 1
+start 
+answer bed 0 2 3, chest 6 1 0, wardrobe 3 5 1, sofa 0 9 0, tv 0 11 2, dining 9 1 0, table 0 1 0, rug 0 1 1
 
 day 2026-12-09
 room day-2026-12-09
 name The Barn
-size 10 10
-bathroom 0 0 3 3
-door 3 0 N in
-door 3 2 W
-door 5 0 W
-door 4 3 N
-window 0 7 W
-window 9 5 E
-window 9 6 E
-window 9 7 E
-window 9 1 E
-window 9 2 E
-toilet 0 0 N
-basin 1 0 N
-shower 2 2
-kitchen 7 9 3 1
-bedroom 0 3 5 7
-wall 4 0 E
-wall 4 1 E
-wall 4 2 E
-wall 3 2 S
-wall 4 2 S
-wall 4 3 E
+size 11 11
+outside 3 10 1 1
+outside 6 1 1 1
+outside 7 1 1 1
+outside 8 1 1 1
+outside 9 1 1 1
+outside 10 1 1 1
+outside 0 0 1 1
+outside 1 0 1 1
+outside 2 0 1 1
+outside 3 0 1 1
+outside 4 0 1 1
+outside 5 0 1 1
+outside 6 0 1 1
+outside 7 0 1 1
+outside 8 0 1 1
+outside 9 0 1 1
+outside 10 0 1 1
+bathroom 3 7 1 1
+bathroom 4 7 1 1
+bathroom 3 6 1 1
+bathroom 4 6 1 1
+bathroom 3 5 1 1
+bathroom 4 5 1 1
+door 5 8 N
+door 4 4 E
+door 6 2 W
+door 6 10 W
+door 5 6 W
+door 5 1 N in
+window 5 10 S
+window 10 9 E
+window 10 8 E
+window 7 10 S
+window 0 6 W
+window 0 5 W
+window 0 4 W
+window 10 2 N
+toilet 3 7 S
+basin 4 7 S
+shower 4 5
+kitchen 8 10 3 1
+bedroom 0 7 1 1
+bedroom 1 7 1 1
+bedroom 2 7 1 1
+bedroom 0 6 1 1
+bedroom 1 6 1 1
+bedroom 2 6 1 1
+bedroom 0 5 1 1
+bedroom 1 5 1 1
+bedroom 2 5 1 1
+bedroom 0 4 1 1
+bedroom 1 4 1 1
+bedroom 2 4 1 1
+bedroom 3 4 1 1
+bedroom 4 4 1 1
+bedroom 0 3 1 1
+bedroom 1 3 1 1
+bedroom 2 3 1 1
+bedroom 3 3 1 1
+bedroom 4 3 1 1
+bedroom 0 2 1 1
+bedroom 1 2 1 1
+bedroom 2 2 1 1
+bedroom 3 2 1 1
+bedroom 4 2 1 1
+bedroom 0 1 1 1
+bedroom 1 1 1 1
+bedroom 2 1 1 1
+bedroom 3 1 1 1
+bedroom 4 1 1 1
+wall 5 10 E
+wall 5 9 E
+wall 0 8 N
+wall 1 8 N
+wall 2 8 N
+wall 5 8 E
+wall 5 8 N
+wall 6 8 N
+wall 7 8 N
+wall 8 8 N
+wall 9 8 N
+wall 10 8 N
+wall 5 7 E
+wall 5 6 E
+wall 5 5 E
 wall 4 4 E
-wall 4 5 E
-wall 4 6 E
-wall 4 7 E
-wall 4 8 E
-wall 4 9 E
-rules rooms wall toilet line sides view entry doors standing reach chi cook light table loose open sofa tv rug cosy seat desklight apart plant
-picker loveseat, smallrug, roundrug, runner, lamp, shelf, bookcase, chest, unit
-start bed 6 0 2, table 4 9 2, wardrobe 9 3 3, sofa 6 4 2, tv 3 4 3, rug 5 5 3, desk 0 7 1, plant 4 0 1
-answer bed 1 7 2, wardrobe 0 3 0, desk 7 0 2, sofa 5 1 3, tv 7 2 1, table 0 9 0, plant 8 2 0, rug 0 5 0
+wall 5 4 E
+wall 4 3 E
+wall 5 3 E
+wall 4 2 E
+wall 5 2 E
+wall 4 1 E
+rules needs rooms wall toilet line sides view entry doors standing reach chi dining cook light table loose open sofa tv rug cosy
+picker bed, table, wardrobe, sofa, tv, rug, dining, chest, coffee, loveseat, smallrug, roundrug, runner, lamp, plant, shelf, bookcase, unit, armchair
+needs sleep 2 sit 3 store 2 eat 1
+start 
+answer bed 1 1 0, chest 3 1 0, wardrobe 2 5 1, sofa 7 2 0, tv 7 7 2, dining 6 4 0, coffee 9 4 0, table 0 1 0, rug 0 1 0
 
 day 2026-12-10
 room day-2026-12-10
 name The Schoolhouse
-size 9 8
-bathroom 7 0 2 3
-door 5 0 N in
-door 6 0 E
-door 3 2 E
-door 3 6 E
-window 8 6 E
-window 8 7 E
-window 7 7 S
-window 6 7 S
-window 5 7 S
-window 3 0 N
-window 2 0 N
-toilet 8 0 N
-basin 7 0 N
-kitchen 0 0 2 1
-bedroom 4 3 5 5
-wall 4 0 W
-wall 4 1 W
-wall 4 2 W
-wall 6 2 S
-wall 5 2 S
+size 12 12
+outside 3 0 1 1
+outside 2 11 1 1
+outside 3 11 1 1
+outside 4 11 1 1
+outside 5 11 1 1
+outside 6 11 1 1
+outside 7 11 1 1
+outside 8 11 1 1
+outside 9 11 1 1
+outside 10 11 1 1
+outside 11 11 1 1
+bathroom 2 3 1 1
+bathroom 3 3 1 1
+bathroom 2 4 1 1
+bathroom 3 4 1 1
+door 5 2 S
+door 3 9 E
+door 6 8 W
+door 6 0 W
+door 4 4 W
+door 5 10 S in
+window 0 11 S
+window 0 11 W
+window 1 11 E
+window 1 11 S
+window 0 1 W
+window 0 2 W
+window 11 2 E
+window 11 3 E
+window 0 10 W
+window 8 10 S
+window 9 10 S
+toilet 2 3 N
+basin 3 3 N
+kitchen 10 0 2 1
+bedroom 0 3 1 1
+bedroom 1 3 1 1
+bedroom 0 4 1 1
+bedroom 1 4 1 1
+bedroom 0 5 1 1
+bedroom 1 5 1 1
+bedroom 2 5 1 1
+bedroom 3 5 1 1
+bedroom 0 6 1 1
+bedroom 1 6 1 1
+bedroom 2 6 1 1
+bedroom 3 6 1 1
+bedroom 0 7 1 1
+bedroom 1 7 1 1
+bedroom 2 7 1 1
+bedroom 3 7 1 1
+bedroom 0 8 1 1
+bedroom 1 8 1 1
+bedroom 2 8 1 1
+bedroom 3 8 1 1
+bedroom 0 9 1 1
+bedroom 1 9 1 1
+bedroom 2 9 1 1
+bedroom 3 9 1 1
+bedroom 0 10 1 1
+bedroom 1 10 1 1
+bedroom 2 10 1 1
+bedroom 3 10 1 1
+bedroom 0 11 1 1
+bedroom 1 11 1 1
+wall 5 0 E
+wall 5 1 E
+wall 0 2 S
+wall 1 2 S
 wall 4 2 S
-wall 4 3 W
-wall 4 4 W
-wall 4 5 W
-wall 4 6 W
-wall 4 7 W
-rules rooms wall toilet line sides view entry doors standing reach chi cook light table loose open sofa tv rug cosy
-picker loveseat, smallrug, roundrug, runner, lamp, plant, shelf, bookcase, chest, unit
-start bed 1 1 2, table 6 2 1, wardrobe 6 6 0, sofa 1 7 0, tv 7 3 1, rug 0 3 1
-answer bed 6 4 1, wardrobe 6 1 1, sofa 0 7 2, tv 0 2 0, table 8 3 0, rug 0 3 1
+wall 5 2 E
+wall 5 2 S
+wall 5 3 E
+wall 6 3 S
+wall 7 3 S
+wall 8 3 S
+wall 9 3 S
+wall 10 3 S
+wall 11 3 S
+wall 5 4 E
+wall 3 5 E
+wall 5 5 E
+wall 3 6 E
+wall 5 6 E
+wall 3 7 E
+wall 5 7 E
+wall 3 8 E
+wall 5 8 E
+wall 3 9 E
+wall 5 9 E
+wall 3 10 E
+wall 5 10 E
+rules needs rooms wall toilet line sides view entry doors standing reach chi dining cook light table loose open sofa tv rug cosy
+picker bed, table, wardrobe, sofa, tv, rug, dining, loveseat, smallrug, roundrug, runner, lamp, plant, shelf, bookcase, chest, unit, armchair, coffee
+needs sleep 2 sit 3 store 2 eat 1
+start 
+answer bed 0 6 3, wardrobe 0 3 0, sofa 9 4 0, tv 10 10 2, dining 7 0 0, table 0 5 0, rug 9 4 1
 
 day 2026-12-11
 room day-2026-12-11
 name The Mill
-size 11 8
-bathroom 8 0 3 4
-door 7 0 N in
-door 7 1 E
-door 5 1 E
-door 5 5 E
-window 7 7 S
-window 6 7 S
-window 0 4 W
-window 0 5 W
-window 5 7 S
-window 4 0 N
-window 3 0 N
-window 2 0 N
-toilet 10 0 N
-basin 9 0 N
-shower 8 3
-kitchen 0 7 2 1
-bedroom 6 4 5 4
-wall 6 0 W
-wall 6 1 W
-wall 6 2 W
-wall 6 3 W
-wall 7 3 S
-wall 6 3 S
-wall 6 4 W
-wall 6 5 W
-wall 6 6 W
-wall 6 7 W
-rules rooms wall toilet line sides view entry doors standing reach chi cook light table loose open sofa tv rug cosy
-picker loveseat, smallrug, roundrug, runner, lamp, plant, shelf, bookcase, chest, unit
-start bed 2 1 2, table 1 4 1, wardrobe 8 6 2, sofa 8 7 2, tv 6 1 1, rug 0 4 0
-answer bed 8 5 1, wardrobe 5 2 1, sofa 0 0 3, tv 2 0 1, table 10 4 0, rug 0 0 0
+size 11 11
+outside 0 0 1 1
+outside 1 0 1 1
+outside 2 0 1 1
+outside 3 0 1 1
+outside 4 0 1 1
+outside 5 0 1 1
+outside 6 0 1 1
+outside 7 0 1 1
+outside 8 0 1 1
+outside 9 0 1 1
+outside 10 0 1 1
+bathroom 2 6 1 1
+bathroom 3 6 1 1
+bathroom 4 6 1 1
+bathroom 2 5 1 1
+bathroom 3 5 1 1
+bathroom 4 5 1 1
+door 5 7 N
+door 4 4 E
+door 6 5 W
+door 6 8 W
+door 5 5 W
+door 5 1 N in
+window 2 10 S
+window 3 10 S
+window 9 10 S
+window 0 1 W
+window 10 5 E
+window 10 4 E
+window 10 3 E
+toilet 2 6 S
+basin 3 6 S
+shower 3 5
+kitchen 6 10 3 1
+bedroom 0 6 1 1
+bedroom 1 6 1 1
+bedroom 0 5 1 1
+bedroom 1 5 1 1
+bedroom 0 4 1 1
+bedroom 1 4 1 1
+bedroom 2 4 1 1
+bedroom 3 4 1 1
+bedroom 4 4 1 1
+bedroom 0 3 1 1
+bedroom 1 3 1 1
+bedroom 2 3 1 1
+bedroom 3 3 1 1
+bedroom 4 3 1 1
+bedroom 0 2 1 1
+bedroom 1 2 1 1
+bedroom 2 2 1 1
+bedroom 3 2 1 1
+bedroom 4 2 1 1
+bedroom 0 1 1 1
+bedroom 1 1 1 1
+bedroom 2 1 1 1
+bedroom 3 1 1 1
+bedroom 4 1 1 1
+wall 5 10 E
+wall 5 9 E
+wall 5 8 E
+wall 6 8 N
+wall 7 8 N
+wall 8 8 N
+wall 9 8 N
+wall 10 8 N
+wall 0 7 N
+wall 1 7 N
+wall 5 7 E
+wall 5 7 N
+wall 5 6 E
+wall 5 5 E
+wall 4 4 E
+wall 5 4 E
+wall 4 3 E
+wall 5 3 E
+wall 4 2 E
+wall 5 2 E
+wall 4 1 E
+wall 5 1 E
+rules needs rooms wall toilet line sides view entry doors standing reach chi dining cook light table loose open sofa tv rug cosy
+picker bed, table, wardrobe, sofa, tv, rug, dining, chest, loveseat, smallrug, roundrug, runner, lamp, plant, shelf, bookcase, unit, armchair, coffee
+needs sleep 2 sit 3 store 2 eat 1
+start 
+answer bed 1 1 0, chest 3 1 0, wardrobe 1 5 1, sofa 6 1 0, tv 7 7 2, dining 8 3 0, table 0 1 0, rug 0 1 0
 
 day 2026-12-12
 room day-2026-12-12
 name The Back Bedroom
-size 9 8
-bathroom 6 4 3 4
-door 4 7 S in
-door 5 7 E
-door 3 7 E
-door 3 3 E
-window 8 3 E
-window 8 2 E
-window 4 0 N
-window 3 0 N
-window 2 0 N
-window 1 0 N
-window 0 0 N
-window 0 5 W
-window 0 4 W
-window 0 3 W
-toilet 8 7 S
-basin 7 7 S
-shower 6 4
-bedroom 4 0 5 4
-wall 4 7 W
-wall 4 6 W
-wall 4 5 W
-wall 4 4 W
-wall 5 4 N
-wall 4 4 N
-wall 4 3 W
-wall 4 2 W
-wall 4 1 W
-wall 4 0 W
-rules rooms wall toilet line sides view entry doors standing reach chi light table loose open sofa tv rug cosy
-picker loveseat, smallrug, roundrug, runner, lamp, plant, shelf, bookcase, chest
-start bed 1 2 2, table 0 4 1, wardrobe 6 1 0, sofa 5 0 1, tv 2 6 1, rug 0 2 1, unit 1 1 2
-answer bed 5 0 0, wardrobe 4 4 0, unit 0 0 0, sofa 0 1 0, tv 0 3 2, table 4 0 0, rug 4 0 0
+size 10 10
+outside 4 1 1 1
+outside 3 1 1 1
+outside 2 1 1 1
+outside 1 1 1 1
+outside 0 1 1 1
+outside 9 0 1 1
+outside 5 0 1 1
+outside 4 0 1 1
+outside 3 0 1 1
+outside 2 0 1 1
+outside 1 0 1 1
+outside 0 0 1 1
+bathroom 7 6 1 1
+bathroom 6 6 1 1
+bathroom 7 5 1 1
+bathroom 6 5 1 1
+door 5 7 N
+door 6 1 W
+door 4 2 E
+door 4 9 E
+door 5 6 E
+door 5 1 N in
+window 8 0 N
+window 8 0 E
+window 7 0 N
+window 6 0 W
+window 6 0 N
+window 7 9 S
+window 0 8 W
+window 9 1 N
+window 1 2 N
+window 0 2 N
+toilet 7 6 S
+basin 7 5 N
+kitchen 0 9 3 1
+bedroom 9 6 1 1
+bedroom 8 6 1 1
+bedroom 9 5 1 1
+bedroom 8 5 1 1
+bedroom 9 4 1 1
+bedroom 8 4 1 1
+bedroom 7 4 1 1
+bedroom 6 4 1 1
+bedroom 9 3 1 1
+bedroom 8 3 1 1
+bedroom 7 3 1 1
+bedroom 6 3 1 1
+bedroom 9 2 1 1
+bedroom 8 2 1 1
+bedroom 7 2 1 1
+bedroom 6 2 1 1
+bedroom 9 1 1 1
+bedroom 8 1 1 1
+bedroom 7 1 1 1
+bedroom 6 1 1 1
+bedroom 8 0 1 1
+bedroom 7 0 1 1
+bedroom 6 0 1 1
+wall 5 9 W
+wall 5 8 W
+wall 9 7 N
+wall 8 7 N
+wall 5 7 W
+wall 5 7 N
+wall 4 7 N
+wall 3 7 N
+wall 2 7 N
+wall 1 7 N
+wall 0 7 N
+wall 5 6 W
+wall 5 5 W
+wall 6 4 W
+wall 5 4 W
+wall 6 3 W
+wall 5 3 W
+wall 6 2 W
+wall 5 2 W
+wall 6 1 W
+rules needs rooms wall toilet line sides view entry doors standing reach chi dining cook light table loose open sofa tv rug cosy plant
+picker bed, table, wardrobe, sofa, tv, rug, dining, unit, plant, loveseat, smallrug, roundrug, runner, lamp, shelf, bookcase, chest, armchair, coffee
+needs sleep 2 sit 3 store 2 eat 1
+start 
+answer bed 7 2 1, wardrobe 9 5 1, unit 0 2 0, sofa 0 3 0, tv 0 6 2, dining 6 7 0, table 9 1 0, plant 7 0 0, rug 7 1 1
 
 day 2026-12-13
 room day-2026-12-13
 name The Front Room
-size 9 8
-bathroom 7 5 2 3
-door 4 7 S in
-door 6 5 E
-door 3 7 E
-door 4 4 S
-window 4 0 N
-window 3 0 N
-window 2 0 N
-window 8 2 E
-window 8 1 E
-window 8 0 E
-window 0 1 W
-window 0 5 W
-window 0 4 W
-window 0 3 W
-window 1 0 N
+size 10 12
+outside 3 11 1 1
+outside 6 1 1 1
+outside 7 1 1 1
+outside 8 1 1 1
+outside 9 1 1 1
+outside 3 0 1 1
+outside 4 0 1 1
+outside 5 0 1 1
+outside 6 0 1 1
+outside 7 0 1 1
+outside 8 0 1 1
+outside 9 0 1 1
+bathroom 3 8 1 1
+bathroom 4 8 1 1
+bathroom 3 7 1 1
+bathroom 4 7 1 1
+bathroom 3 6 1 1
+bathroom 4 6 1 1
+door 5 9 N
+door 4 2 E
+door 6 7 W
+door 6 9 W
+door 5 7 W
+door 5 1 N in
 window 0 0 N
-toilet 8 7 S
-basin 7 7 S
-bedroom 4 0 5 5
-wall 4 7 W
-wall 4 6 W
-wall 4 5 W
-wall 6 5 N
-wall 5 5 N
-wall 4 5 N
-wall 4 4 W
-wall 4 3 W
-wall 4 2 W
-wall 4 1 W
-wall 4 0 W
-rules rooms wall toilet line sides view entry doors standing reach chi light table loose open sofa tv rug cosy plant
-picker loveseat, smallrug, roundrug, runner, lamp, shelf, bookcase, chest, unit
-start bed 0 2 2, table 3 6 0, wardrobe 4 5 1, sofa 4 3 2, tv 4 1 0, rug 5 1 0, plant 0 7 3
-answer bed 5 0 0, wardrobe 3 2 1, sofa 0 7 2, tv 0 1 0, table 4 0 0, plant 0 0 0, rug 4 0 0
+window 0 0 W
+window 1 0 N
+window 2 0 E
+window 2 0 N
+window 0 10 W
+window 0 9 W
+window 9 11 E
+window 9 10 E
+window 9 9 E
+window 0 2 W
+window 0 1 W
+window 3 1 N
+window 9 3 E
+window 9 2 E
+toilet 3 8 S
+basin 4 8 S
+shower 4 6
+kitchen 6 11 3 1
+bedroom 0 8 1 1
+bedroom 1 8 1 1
+bedroom 2 8 1 1
+bedroom 0 7 1 1
+bedroom 1 7 1 1
+bedroom 2 7 1 1
+bedroom 0 6 1 1
+bedroom 1 6 1 1
+bedroom 2 6 1 1
+bedroom 0 5 1 1
+bedroom 1 5 1 1
+bedroom 2 5 1 1
+bedroom 3 5 1 1
+bedroom 4 5 1 1
+bedroom 0 4 1 1
+bedroom 1 4 1 1
+bedroom 2 4 1 1
+bedroom 3 4 1 1
+bedroom 4 4 1 1
+bedroom 0 3 1 1
+bedroom 1 3 1 1
+bedroom 2 3 1 1
+bedroom 3 3 1 1
+bedroom 4 3 1 1
+bedroom 0 2 1 1
+bedroom 1 2 1 1
+bedroom 2 2 1 1
+bedroom 3 2 1 1
+bedroom 4 2 1 1
+bedroom 0 1 1 1
+bedroom 1 1 1 1
+bedroom 2 1 1 1
+bedroom 3 1 1 1
+bedroom 4 1 1 1
+bedroom 0 0 1 1
+bedroom 1 0 1 1
+bedroom 2 0 1 1
+wall 5 11 E
+wall 5 10 E
+wall 0 9 N
+wall 1 9 N
+wall 2 9 N
+wall 5 9 E
+wall 5 9 N
+wall 6 9 N
+wall 7 9 N
+wall 8 9 N
+wall 9 9 N
+wall 5 8 E
+wall 5 7 E
+wall 5 6 E
+wall 4 5 E
+wall 5 5 E
+wall 4 4 E
+wall 5 4 E
+wall 4 3 E
+wall 5 3 E
+wall 4 2 E
+wall 5 2 E
+wall 4 1 E
+rules needs rooms wall toilet line sides view entry doors standing reach chi dining cook light table loose open sofa tv rug cosy
+picker bed, table, wardrobe, sofa, tv, rug, dining, loveseat, smallrug, roundrug, runner, lamp, plant, shelf, bookcase, chest, unit, armchair, coffee
+needs sleep 2 sit 3 store 2 eat 1
+start 
+answer bed 0 3 3, wardrobe 4 3 1, sofa 6 2 0, tv 7 8 2, dining 8 4 0, table 0 2 0, rug 0 2 1
 
 day 2026-12-14
 room day-2026-12-14
 name The Penthouse
-size 11 8
-outside 8 6 3 2
-bathroom 0 5 2 3
-door 2 7 S in
-door 2 7 W
-door 4 5 W
-door 4 3 W
+size 12 12
+outside 6 1 1 1
+outside 7 1 1 1
+outside 8 1 1 1
+outside 9 1 1 1
+outside 10 1 1 1
+outside 11 1 1 1
+outside 3 0 1 1
+outside 4 0 1 1
+outside 5 0 1 1
+outside 6 0 1 1
+outside 7 0 1 1
+outside 8 0 1 1
+outside 9 0 1 1
+outside 10 0 1 1
+outside 11 0 1 1
+bathroom 3 7 1 1
+bathroom 4 7 1 1
+bathroom 3 6 1 1
+bathroom 4 6 1 1
+door 5 8 N
+door 4 4 E
+door 6 6 W
+door 6 9 W
+door 5 6 W
+door 5 1 N in
 window 0 0 N
-window 9 0 N
-window 10 0 N
-toilet 0 7 S
-basin 1 7 S
-bedroom 0 0 4 5
-wall 3 7 E
-wall 3 6 E
-wall 3 5 E
-wall 2 5 N
-wall 3 5 N
-wall 3 4 E
-wall 3 3 E
-wall 3 2 E
-wall 3 1 E
-wall 3 0 E
-rules rooms wall toilet line sides view entry doors standing reach chi light table loose open sofa tv rug cosy
-picker loveseat, smallrug, roundrug, runner, lamp, plant, shelf, bookcase
-start bed 7 2 0, table 3 4 0, wardrobe 2 6 0, sofa 0 2 2, tv 8 0 2, rug 0 0 2, chest 4 1 0, unit 6 2 3
-answer bed 1 0 0, chest 4 0 0, wardrobe 6 0 0, unit 8 0 0, sofa 8 1 0, tv 8 3 2, table 0 0 0, rug 0 0 0
+window 0 0 W
+window 1 0 N
+window 2 0 E
+window 2 0 N
+window 3 11 S
+window 4 11 S
+window 0 11 S
+window 1 11 S
+window 11 8 E
+window 3 1 N
+window 0 7 W
+window 0 6 W
+window 10 2 N
+window 11 6 E
+window 11 5 E
+window 11 4 E
+toilet 3 7 S
+basin 4 7 S
+kitchen 8 11 3 1
+bedroom 0 7 1 1
+bedroom 1 7 1 1
+bedroom 2 7 1 1
+bedroom 0 6 1 1
+bedroom 1 6 1 1
+bedroom 2 6 1 1
+bedroom 0 5 1 1
+bedroom 1 5 1 1
+bedroom 2 5 1 1
+bedroom 3 5 1 1
+bedroom 4 5 1 1
+bedroom 0 4 1 1
+bedroom 1 4 1 1
+bedroom 2 4 1 1
+bedroom 3 4 1 1
+bedroom 4 4 1 1
+bedroom 0 3 1 1
+bedroom 1 3 1 1
+bedroom 2 3 1 1
+bedroom 3 3 1 1
+bedroom 4 3 1 1
+bedroom 0 2 1 1
+bedroom 1 2 1 1
+bedroom 2 2 1 1
+bedroom 3 2 1 1
+bedroom 4 2 1 1
+bedroom 0 1 1 1
+bedroom 1 1 1 1
+bedroom 2 1 1 1
+bedroom 3 1 1 1
+bedroom 4 1 1 1
+bedroom 0 0 1 1
+bedroom 1 0 1 1
+bedroom 2 0 1 1
+wall 5 11 E
+wall 5 10 E
+wall 5 9 E
+wall 0 8 N
+wall 1 8 N
+wall 2 8 N
+wall 5 8 E
+wall 5 8 N
+wall 6 8 N
+wall 7 8 N
+wall 8 8 N
+wall 9 8 N
+wall 10 8 N
+wall 11 8 N
+wall 5 7 E
+wall 5 6 E
+wall 4 5 E
+wall 5 5 E
+wall 4 4 E
+wall 5 4 E
+wall 4 3 E
+wall 5 3 E
+wall 4 2 E
+wall 5 2 E
+wall 4 1 E
+rules needs rooms wall toilet line sides view entry doors standing reach chi dining cook light table loose open sofa tv rug cosy
+picker bed, table, wardrobe, sofa, tv, rug, dining, bookcase, unit, loveseat, smallrug, roundrug, runner, lamp, plant, shelf, chest, armchair, coffee
+needs sleep 2 sit 3 store 2 eat 1
+start 
+answer bed 0 2 3, wardrobe 4 1 1, bookcase 6 2 0, unit 0 0 0, sofa 7 7 2, tv 8 2 0, dining 9 3 0, table 0 1 0, rug 0 1 1
 
 day 2026-12-15
 room day-2026-12-15
 name The Basement Flat
-size 10 10
-bathroom 0 6 2 4
-door 2 9 S in
-door 2 8 W
-door 5 9 W
-door 5 2 W
-window 0 4 W
+size 10 12
+outside 4 11 1 1
+outside 7 1 1 1
+outside 8 1 1 1
+outside 9 1 1 1
+outside 3 0 1 1
+outside 4 0 1 1
+outside 5 0 1 1
+outside 6 0 1 1
+outside 7 0 1 1
+outside 8 0 1 1
+outside 9 0 1 1
+bathroom 2 7 1 1
+bathroom 3 7 1 1
+bathroom 4 7 1 1
+bathroom 2 6 1 1
+bathroom 3 6 1 1
+bathroom 4 6 1 1
+bathroom 2 5 1 1
+bathroom 3 5 1 1
+bathroom 4 5 1 1
+door 5 8 N
+door 4 1 E
+door 7 5 W
+door 7 8 W
+door 5 7 W
+door 6 1 N in
+window 0 0 N
+window 0 0 W
+window 1 0 N
+window 2 0 E
+window 2 0 N
+window 2 11 S
+window 9 10 E
+window 9 9 E
 window 0 3 W
 window 0 2 W
-window 9 9 S
-window 9 0 E
-toilet 0 9 S
-basin 1 9 S
-shower 1 6
-bedroom 0 0 5 6
-wall 4 9 E
-wall 4 8 E
-wall 4 7 E
-wall 4 6 E
-wall 2 6 N
-wall 3 6 N
-wall 4 6 N
-wall 4 5 E
+window 0 1 W
+window 0 4 W
+window 9 2 E
+window 9 3 E
+toilet 2 7 S
+basin 3 7 S
+shower 4 5
+kitchen 7 11 2 1
+bedroom 0 7 1 1
+bedroom 1 7 1 1
+bedroom 0 6 1 1
+bedroom 1 6 1 1
+bedroom 0 5 1 1
+bedroom 1 5 1 1
+bedroom 0 4 1 1
+bedroom 1 4 1 1
+bedroom 2 4 1 1
+bedroom 3 4 1 1
+bedroom 4 4 1 1
+bedroom 0 3 1 1
+bedroom 1 3 1 1
+bedroom 2 3 1 1
+bedroom 3 3 1 1
+bedroom 4 3 1 1
+bedroom 0 2 1 1
+bedroom 1 2 1 1
+bedroom 2 2 1 1
+bedroom 3 2 1 1
+bedroom 4 2 1 1
+bedroom 0 1 1 1
+bedroom 1 1 1 1
+bedroom 2 1 1 1
+bedroom 3 1 1 1
+bedroom 4 1 1 1
+bedroom 0 0 1 1
+bedroom 1 0 1 1
+bedroom 2 0 1 1
+wall 6 11 E
+wall 6 10 E
+wall 6 9 E
+wall 0 8 N
+wall 1 8 N
+wall 5 8 N
+wall 6 8 E
+wall 6 8 N
+wall 7 8 N
+wall 8 8 N
+wall 9 8 N
+wall 6 7 E
+wall 6 6 E
+wall 6 5 E
 wall 4 4 E
+wall 6 4 E
 wall 4 3 E
+wall 6 3 E
 wall 4 2 E
+wall 6 2 E
 wall 4 1 E
-wall 4 0 E
-rules rooms wall toilet line sides view entry doors standing reach chi light table loose open sofa tv rug cosy
-picker loveseat, smallrug, roundrug, runner, lamp, plant, shelf, bookcase, chest, unit
-start bed 3 3 2, table 5 7 3, wardrobe 8 6 0, sofa 2 0 1, tv 6 1 3, rug 1 0 2
-answer bed 1 0 0, wardrobe 5 0 0, sofa 7 0 0, tv 7 2 2, table 0 0 0, rug 0 0 0
+rules needs rooms wall toilet line sides view entry doors standing reach chi dining cook light table loose open sofa tv rug cosy plant
+picker bed, table, wardrobe, sofa, tv, rug, dining, plant, loveseat, smallrug, roundrug, runner, lamp, shelf, bookcase, chest, unit, armchair, coffee
+needs sleep 2 sit 3 store 2 eat 1
+start 
+answer bed 2 2 2, wardrobe 6 3 1, sofa 7 2 0, tv 8 7 2, dining 1 8 0, table 1 4 0, plant 0 0 0, rug 1 2 0
 
 day 2026-12-16
 room day-2026-12-16
 name The Tower Room
-size 9 9
-bathroom 6 0 3 4
-door 4 0 N in
-door 5 2 E
-door 3 3 E
-door 3 6 E
-window 8 8 S
-window 7 8 S
-window 8 4 E
-window 8 5 E
-window 3 0 N
-window 2 0 N
-window 0 0 N
-window 1 0 N
-toilet 8 0 N
-basin 7 0 N
-shower 6 3
-kitchen 1 8 3 1
-bedroom 4 4 5 5
-wall 4 0 W
-wall 4 1 W
-wall 4 2 W
-wall 4 3 W
-wall 5 3 S
-wall 4 3 S
-wall 4 4 W
-wall 4 5 W
-wall 4 6 W
-wall 4 7 W
-wall 4 8 W
-rules rooms wall toilet line sides view entry doors standing reach chi cook light table loose open sofa tv rug cosy plant
-picker loveseat, smallrug, roundrug, runner, lamp, shelf, bookcase, unit
-start bed 1 1 3, table 4 1 3, wardrobe 4 2 1, sofa 5 8 2, tv 1 7 0, rug 0 4 2, chest 0 3 0, plant 5 6 2
-answer bed 5 4 0, chest 0 0 0, wardrobe 5 8 2, sofa 0 1 3, tv 2 1 1, table 4 4 0, plant 2 0 0, rug 4 4 0
+size 10 12
+outside 6 1 1 1
+outside 7 1 1 1
+outside 8 1 1 1
+outside 9 1 1 1
+outside 0 0 1 1
+outside 1 0 1 1
+outside 2 0 1 1
+outside 3 0 1 1
+outside 4 0 1 1
+outside 5 0 1 1
+outside 6 0 1 1
+outside 7 0 1 1
+outside 8 0 1 1
+outside 9 0 1 1
+bathroom 1 7 1 1
+bathroom 2 7 1 1
+bathroom 3 7 1 1
+bathroom 1 6 1 1
+bathroom 2 6 1 1
+bathroom 3 6 1 1
+bathroom 1 5 1 1
+bathroom 2 5 1 1
+bathroom 3 5 1 1
+door 4 8 N
+door 3 1 E
+door 6 3 W
+door 6 11 W
+door 4 5 W
+door 4 1 N in
+window 0 9 W
+window 4 11 S
+window 9 11 E
+window 9 11 S
+window 3 1 N
+window 0 1 N
+window 9 6 E
+window 9 5 E
+window 9 4 E
+window 9 3 E
+toilet 1 7 S
+basin 2 7 S
+shower 2 5
+bedroom 0 7 1 1
+bedroom 0 6 1 1
+bedroom 0 5 1 1
+bedroom 0 4 1 1
+bedroom 1 4 1 1
+bedroom 2 4 1 1
+bedroom 3 4 1 1
+bedroom 0 3 1 1
+bedroom 1 3 1 1
+bedroom 2 3 1 1
+bedroom 3 3 1 1
+bedroom 0 2 1 1
+bedroom 1 2 1 1
+bedroom 2 2 1 1
+bedroom 3 2 1 1
+bedroom 0 1 1 1
+bedroom 1 1 1 1
+bedroom 2 1 1 1
+bedroom 3 1 1 1
+wall 5 11 E
+wall 5 10 E
+wall 5 9 E
+wall 6 9 N
+wall 7 9 N
+wall 8 9 N
+wall 9 9 N
+wall 0 8 N
+wall 4 8 N
+wall 5 8 E
+wall 5 8 N
+wall 5 7 E
+wall 5 6 E
+wall 5 5 E
+wall 3 4 E
+wall 5 4 E
+wall 3 3 E
+wall 5 3 E
+wall 3 2 E
+wall 5 2 E
+wall 3 1 E
+rules needs rooms wall toilet line sides view entry doors standing reach chi dining light table loose open sofa tv rug cosy
+picker bed, table, wardrobe, sofa, tv, rug, dining, loveseat, smallrug, roundrug, runner, lamp, plant, shelf, bookcase, chest, unit, armchair, coffee
+needs sleep 2 sit 3 store 2 eat 1
+start 
+answer bed 1 2 2, wardrobe 5 6 1, sofa 7 2 0, tv 7 8 2, dining 6 4 0, table 3 4 0, rug 0 2 0
 
 day 2026-12-17
 room day-2026-12-17
 name The Lighthouse Keeper's
-size 10 8
-bathroom 8 0 2 3
-door 6 0 N in
-door 7 1 E
-door 5 1 E
-door 5 6 E
-window 7 7 S
-window 6 7 S
-window 0 5 W
-window 0 6 W
-window 0 7 W
-window 0 4 W
-toilet 9 0 N
-basin 8 0 N
-kitchen 1 7 3 1
-bedroom 6 3 4 5
-wall 6 0 W
-wall 6 1 W
-wall 6 2 W
-wall 7 2 S
-wall 6 2 S
-wall 6 3 W
-wall 6 4 W
-wall 6 5 W
-wall 6 6 W
-wall 6 7 W
-rules rooms wall toilet line sides view entry doors standing reach chi cook light table loose open sofa tv rug cosy plant
-picker loveseat, smallrug, roundrug, runner, lamp, shelf, bookcase, unit
-start bed 2 4 1, table 8 3 1, wardrobe 2 3 2, sofa 4 1 3, tv 4 6 3, rug 6 3 2, plant 8 4 3, chest 6 1 1
-answer bed 6 3 0, chest 0 0 0, wardrobe 2 0 0, sofa 0 1 3, tv 2 2 1, table 5 3 0, plant 0 4 0, rug 0 1 0
+size 10 12
+outside 2 11 1 1
+outside 0 0 1 1
+outside 1 0 1 1
+outside 2 0 1 1
+outside 3 0 1 1
+outside 4 0 1 1
+outside 5 0 1 1
+outside 6 0 1 1
+outside 7 0 1 1
+outside 8 0 1 1
+outside 9 0 1 1
+bathroom 2 8 1 1
+bathroom 3 8 1 1
+bathroom 4 8 1 1
+bathroom 2 7 1 1
+bathroom 3 7 1 1
+bathroom 4 7 1 1
+bathroom 2 6 1 1
+bathroom 3 6 1 1
+bathroom 4 6 1 1
+door 5 9 N
+door 4 1 E
+door 7 7 W
+door 7 11 W
+door 5 7 W
+door 6 1 N in
+window 3 11 W
+window 6 11 S
+window 9 11 S
+window 7 11 S
+window 8 11 S
+window 4 1 N
+window 9 2 E
+window 9 1 E
+toilet 2 8 S
+basin 3 8 S
+shower 4 6
+bedroom 0 8 1 1
+bedroom 1 8 1 1
+bedroom 0 7 1 1
+bedroom 1 7 1 1
+bedroom 0 6 1 1
+bedroom 1 6 1 1
+bedroom 0 5 1 1
+bedroom 1 5 1 1
+bedroom 2 5 1 1
+bedroom 3 5 1 1
+bedroom 4 5 1 1
+bedroom 0 4 1 1
+bedroom 1 4 1 1
+bedroom 2 4 1 1
+bedroom 3 4 1 1
+bedroom 4 4 1 1
+bedroom 0 3 1 1
+bedroom 1 3 1 1
+bedroom 2 3 1 1
+bedroom 3 3 1 1
+bedroom 4 3 1 1
+bedroom 0 2 1 1
+bedroom 1 2 1 1
+bedroom 2 2 1 1
+bedroom 3 2 1 1
+bedroom 4 2 1 1
+bedroom 0 1 1 1
+bedroom 1 1 1 1
+bedroom 2 1 1 1
+bedroom 3 1 1 1
+bedroom 4 1 1 1
+wall 6 11 E
+wall 6 10 E
+wall 0 9 N
+wall 1 9 N
+wall 5 9 N
+wall 6 9 E
+wall 6 9 N
+wall 7 9 N
+wall 8 9 N
+wall 9 9 N
+wall 6 8 E
+wall 6 7 E
+wall 6 6 E
+wall 4 5 E
+wall 6 5 E
+wall 4 4 E
+wall 6 4 E
+wall 4 3 E
+wall 6 3 E
+wall 4 2 E
+wall 6 2 E
+wall 4 1 E
+wall 6 1 E
+rules needs rooms wall toilet line sides view entry doors standing reach chi dining light table loose open sofa tv rug cosy
+picker bed, table, wardrobe, sofa, tv, rug, dining, loveseat, smallrug, roundrug, runner, lamp, plant, shelf, bookcase, chest, unit, armchair, coffee
+needs sleep 2 sit 3 store 2 eat 1
+start 
+answer bed 2 3 2, wardrobe 0 1 0, sofa 0 9 0, tv 0 11 2, dining 7 2 0, table 1 5 0, rug 1 2 0
 
 day 2026-12-18
 room day-2026-12-18
 name The Studio
-size 11 9
-outside 9 7 2 2
-bathroom 0 6 3 3
-door 4 8 S in
-door 3 7 W
-door 5 7 W
-door 3 5 S
-window 3 0 N
-window 8 7 E
-window 6 0 N
-window 7 0 N
-window 8 0 N
-toilet 0 8 S
-basin 1 8 S
-shower 2 6
-bedroom 0 0 5 6
-wall 4 8 E
-wall 4 7 E
-wall 4 6 E
-wall 3 6 N
-wall 4 6 N
-wall 4 5 E
-wall 4 4 E
-wall 4 3 E
-wall 4 2 E
-wall 4 1 E
-wall 4 0 E
-rules rooms wall toilet line sides view entry doors standing reach chi light table loose open sofa tv rug cosy seat desklight apart
-picker loveseat, smallrug, roundrug, runner, lamp, plant, shelf, bookcase, chest, unit
-start bed 9 1 2, table 4 4 1, wardrobe 8 6 1, sofa 8 4 0, tv 5 5 0, rug 5 1 1, desk 5 1 2
-answer bed 1 0 0, wardrobe 9 0 0, desk 6 7 0, sofa 10 2 1, tv 6 2 3, table 0 0 0, rug 0 0 0
+size 11 12
+outside 3 0 1 1
+outside 6 10 1 1
+outside 7 10 1 1
+outside 8 10 1 1
+outside 9 10 1 1
+outside 10 10 1 1
+outside 0 11 1 1
+outside 1 11 1 1
+outside 2 11 1 1
+outside 3 11 1 1
+outside 4 11 1 1
+outside 5 11 1 1
+outside 6 11 1 1
+outside 7 11 1 1
+outside 8 11 1 1
+outside 9 11 1 1
+outside 10 11 1 1
+bathroom 2 3 1 1
+bathroom 3 3 1 1
+bathroom 2 4 1 1
+bathroom 3 4 1 1
+door 5 2 S
+door 3 9 E
+door 6 5 W
+door 6 2 W
+door 4 4 W
+door 5 10 E in
+window 0 1 W
+window 0 2 W
+window 10 0 E
+window 10 1 E
+window 10 2 E
+window 10 0 N
+window 0 10 S
+window 1 10 S
+window 10 5 E
+window 10 6 E
+toilet 2 3 N
+basin 3 3 N
+kitchen 8 0 2 1
+bedroom 0 3 1 1
+bedroom 1 3 1 1
+bedroom 0 4 1 1
+bedroom 1 4 1 1
+bedroom 0 5 1 1
+bedroom 1 5 1 1
+bedroom 2 5 1 1
+bedroom 3 5 1 1
+bedroom 0 6 1 1
+bedroom 1 6 1 1
+bedroom 2 6 1 1
+bedroom 3 6 1 1
+bedroom 0 7 1 1
+bedroom 1 7 1 1
+bedroom 2 7 1 1
+bedroom 3 7 1 1
+bedroom 0 8 1 1
+bedroom 1 8 1 1
+bedroom 2 8 1 1
+bedroom 3 8 1 1
+bedroom 0 9 1 1
+bedroom 1 9 1 1
+bedroom 2 9 1 1
+bedroom 3 9 1 1
+bedroom 0 10 1 1
+bedroom 1 10 1 1
+bedroom 2 10 1 1
+bedroom 3 10 1 1
+wall 5 0 E
+wall 5 1 E
+wall 0 2 S
+wall 1 2 S
+wall 4 2 S
+wall 5 2 E
+wall 5 2 S
+wall 5 3 E
+wall 6 3 S
+wall 7 3 S
+wall 8 3 S
+wall 9 3 S
+wall 10 3 S
+wall 5 4 E
+wall 3 5 E
+wall 5 5 E
+wall 3 6 E
+wall 5 6 E
+wall 3 7 E
+wall 5 7 E
+wall 3 8 E
+wall 5 8 E
+wall 3 9 E
+wall 5 9 E
+wall 3 10 E
+rules needs rooms wall toilet line sides view entry doors standing reach chi dining cook light table loose open sofa tv rug cosy
+picker bed, table, wardrobe, sofa, tv, rug, dining, unit, loveseat, smallrug, roundrug, runner, lamp, plant, shelf, bookcase, chest, armchair, coffee
+needs sleep 2 sit 3 store 2 eat 1
+start 
+answer bed 0 6 3, wardrobe 0 3 0, unit 0 0 0, sofa 7 4 0, tv 7 9 2, dining 7 2 0, table 0 5 0, rug 7 4 1
 
 day 2026-12-19
 room day-2026-12-19
 name The Cottage
-size 11 8
-outside 0 6 2 2
-bathroom 8 4 3 4
-door 6 7 S in
-door 7 6 E
+size 11 11
+outside 8 10 1 1
+outside 5 1 1 1
+outside 4 1 1 1
+outside 3 1 1 1
+outside 2 1 1 1
+outside 1 1 1 1
+outside 0 1 1 1
+outside 8 0 1 1
+outside 7 0 1 1
+outside 6 0 1 1
+outside 5 0 1 1
+outside 4 0 1 1
+outside 3 0 1 1
+outside 2 0 1 1
+outside 1 0 1 1
+outside 0 0 1 1
+bathroom 8 7 1 1
+bathroom 7 7 1 1
+bathroom 8 6 1 1
+bathroom 7 6 1 1
+door 6 8 N
+door 7 1 W
 door 5 4 E
-door 6 3 S
-window 10 3 E
+door 5 10 E
+door 6 6 E
+door 6 1 W in
 window 10 0 N
+window 10 0 E
+window 9 0 W
 window 9 0 N
-window 8 0 N
-window 0 3 W
-window 4 0 N
-window 3 0 N
-window 0 5 W
-window 0 4 W
-toilet 10 7 S
-basin 9 7 S
-shower 8 4
-kitchen 1 0 2 1
-bedroom 6 0 5 4
+window 8 9 S
+window 9 10 W
+window 3 10 S
+window 2 10 S
+window 10 5 E
+window 10 4 E
+window 2 2 N
+window 1 2 N
+toilet 8 7 S
+basin 7 7 S
+bedroom 10 7 1 1
+bedroom 9 7 1 1
+bedroom 10 6 1 1
+bedroom 9 6 1 1
+bedroom 10 5 1 1
+bedroom 9 5 1 1
+bedroom 8 5 1 1
+bedroom 7 5 1 1
+bedroom 10 4 1 1
+bedroom 9 4 1 1
+bedroom 8 4 1 1
+bedroom 7 4 1 1
+bedroom 10 3 1 1
+bedroom 9 3 1 1
+bedroom 8 3 1 1
+bedroom 7 3 1 1
+bedroom 10 2 1 1
+bedroom 9 2 1 1
+bedroom 8 2 1 1
+bedroom 7 2 1 1
+bedroom 10 1 1 1
+bedroom 9 1 1 1
+bedroom 8 1 1 1
+bedroom 7 1 1 1
+bedroom 10 0 1 1
+bedroom 9 0 1 1
+wall 6 10 W
+wall 6 9 W
+wall 10 8 N
+wall 9 8 N
+wall 6 8 W
+wall 6 8 N
+wall 5 8 N
+wall 4 8 N
+wall 3 8 N
+wall 2 8 N
+wall 1 8 N
+wall 0 8 N
 wall 6 7 W
 wall 6 6 W
+wall 7 5 W
 wall 6 5 W
+wall 7 4 W
 wall 6 4 W
-wall 7 4 N
-wall 6 4 N
+wall 7 3 W
 wall 6 3 W
+wall 7 2 W
 wall 6 2 W
-wall 6 1 W
-wall 6 0 W
-rules rooms wall toilet line sides view entry doors standing reach chi cook light table loose open sofa tv rug cosy
-picker loveseat, smallrug, roundrug, runner, lamp, plant, shelf, bookcase, chest, unit
-start bed 1 4 1, table 7 2 1, wardrobe 3 6 3, sofa 3 2 2, tv 8 1 2, rug 1 2 3
-answer bed 8 1 1, wardrobe 5 0 1, sofa 2 7 2, tv 2 2 0, table 10 0 0, rug 7 0 1
+wall 7 1 W
+rules needs rooms wall toilet line sides view entry doors standing reach chi dining light table loose open sofa tv rug cosy
+picker bed, table, wardrobe, sofa, tv, rug, dining, coffee, loveseat, smallrug, roundrug, runner, lamp, plant, shelf, bookcase, chest, unit, armchair
+needs sleep 2 sit 3 store 2 eat 1
+start 
+answer bed 8 2 1, wardrobe 10 6 1, sofa 3 2 0, tv 3 7 2, dining 0 3 0, coffee 2 5 0, table 10 1 0, rug 8 1 1
 
 day 2026-12-20
 room day-2026-12-20
 name The Townhouse
-size 9 8
-bathroom 0 0 3 4
-door 3 0 N in
-door 3 3 W
-door 5 1 W
-door 3 4 N
+size 10 11
+outside 0 0 1 1
+outside 3 0 1 1
+outside 4 0 1 1
+outside 5 0 1 1
+outside 6 0 1 1
+outside 7 0 1 1
+outside 8 0 1 1
+outside 9 0 1 1
+bathroom 2 6 1 1
+bathroom 3 6 1 1
+bathroom 2 5 1 1
+bathroom 3 5 1 1
+door 5 7 N
+door 3 4 E
+door 6 1 W
+door 6 10 W
+door 4 6 W
+door 4 1 N in
+window 1 0 N
+window 1 0 W
+window 2 0 E
+window 2 0 N
+window 1 10 S
+window 2 10 S
+window 7 10 S
+window 8 10 S
 window 0 5 W
-window 0 6 W
-window 0 7 W
-window 8 4 E
-window 8 5 E
-window 8 6 E
-window 8 2 E
-toilet 0 0 N
-basin 1 0 N
-shower 2 3
-kitchen 5 7 3 1
-bedroom 0 4 5 4
-wall 4 0 E
-wall 4 1 E
-wall 4 2 E
-wall 4 3 E
-wall 3 3 S
-wall 4 3 S
-wall 4 4 E
-wall 4 5 E
-wall 4 6 E
-wall 4 7 E
-rules rooms wall toilet line sides view entry doors standing reach chi cook light table loose open sofa tv rug cosy mirror plant
-picker loveseat, smallrug, roundrug, runner, lamp, shelf, bookcase, chest, unit
-start bed 6 0 0, table 1 4 2, wardrobe 0 6 0, sofa 2 7 0, tv 5 5 3, rug 5 0 0, mirror 3 6 1, plant 6 5 2
-answer bed 1 5 2, wardrobe 6 0 0, sofa 5 2 3, tv 7 2 1, table 0 7 0, plant 8 2 0, mirror 4 4 0, rug 5 2 0
+window 0 4 W
+window 9 1 E
+window 9 3 E
+toilet 2 6 S
+basin 2 5 N
+bedroom 0 6 1 1
+bedroom 1 6 1 1
+bedroom 0 5 1 1
+bedroom 1 5 1 1
+bedroom 0 4 1 1
+bedroom 1 4 1 1
+bedroom 2 4 1 1
+bedroom 3 4 1 1
+bedroom 0 3 1 1
+bedroom 1 3 1 1
+bedroom 2 3 1 1
+bedroom 3 3 1 1
+bedroom 0 2 1 1
+bedroom 1 2 1 1
+bedroom 2 2 1 1
+bedroom 3 2 1 1
+bedroom 0 1 1 1
+bedroom 1 1 1 1
+bedroom 2 1 1 1
+bedroom 3 1 1 1
+bedroom 1 0 1 1
+bedroom 2 0 1 1
+wall 5 10 E
+wall 5 9 E
+wall 5 8 E
+wall 6 8 N
+wall 7 8 N
+wall 8 8 N
+wall 9 8 N
+wall 0 7 N
+wall 1 7 N
+wall 4 7 N
+wall 5 7 E
+wall 5 7 N
+wall 5 6 E
+wall 5 5 E
+wall 3 4 E
+wall 5 4 E
+wall 3 3 E
+wall 5 3 E
+wall 3 2 E
+wall 5 2 E
+wall 3 1 E
+wall 5 1 E
+rules needs rooms wall toilet line sides view entry doors standing reach chi dining light table loose open sofa tv rug cosy
+picker bed, table, wardrobe, sofa, tv, rug, dining, loveseat, smallrug, roundrug, runner, lamp, plant, shelf, bookcase, chest, unit, armchair, coffee
+needs sleep 2 sit 3 store 2 eat 1
+start 
+answer bed 0 2 3, wardrobe 5 2 1, sofa 7 1 0, tv 7 7 2, dining 6 3 0, table 0 1 0, rug 0 1 1
 
 day 2026-12-21
 room day-2026-12-21
 name The Maisonette
-size 11 10
-outside 9 7 2 3
-bathroom 0 6 2 4
-door 2 9 S in
-door 2 7 W
-door 5 6 W
-door 2 5 S
+size 12 12
+outside 11 0 1 1
+outside 10 0 1 1
+outside 9 0 1 1
+outside 8 0 1 1
+outside 7 0 1 1
+outside 6 0 1 1
+outside 5 0 1 1
+outside 4 0 1 1
+outside 3 0 1 1
+outside 2 0 1 1
+outside 1 0 1 1
+outside 0 0 1 1
+bathroom 9 8 1 1
+bathroom 8 8 1 1
+bathroom 7 8 1 1
+bathroom 9 7 1 1
+bathroom 8 7 1 1
+bathroom 7 7 1 1
+door 6 9 N
+door 7 1 W
+door 4 7 E
+door 4 11 E
+door 6 8 E
+door 5 1 N in
+window 5 11 S
+window 0 8 W
+window 9 1 N
+window 0 6 W
 window 0 5 W
-window 0 4 W
-window 0 2 W
-window 0 1 W
-window 9 6 S
-window 10 6 S
-window 6 0 N
-window 7 0 N
-window 8 0 N
-window 10 5 E
-window 10 4 E
-window 10 3 E
-toilet 0 9 S
-basin 1 9 S
-shower 1 6
-bedroom 0 0 5 6
-wall 4 9 E
-wall 4 8 E
-wall 4 7 E
-wall 4 6 E
-wall 2 6 N
-wall 3 6 N
-wall 4 6 N
-wall 4 5 E
-wall 4 4 E
-wall 4 3 E
-wall 4 2 E
-wall 4 1 E
-wall 4 0 E
-rules rooms wall toilet line sides view entry doors standing reach chi light table loose open sofa tv rug cosy plant
-picker loveseat, smallrug, roundrug, runner, lamp, shelf, bookcase, chest, unit
-start bed 5 4 3, table 8 8 3, wardrobe 5 1 1, sofa 6 9 0, tv 3 5 2, rug 1 1 3, plant 3 1 2
-answer bed 3 0 0, wardrobe 0 0 0, sofa 10 0 1, tv 6 0 3, table 2 0 0, plant 7 0 0, rug 6 0 0
+toilet 9 8 S
+basin 8 8 S
+shower 7 7
+bedroom 11 8 1 1
+bedroom 10 8 1 1
+bedroom 11 7 1 1
+bedroom 10 7 1 1
+bedroom 11 6 1 1
+bedroom 10 6 1 1
+bedroom 9 6 1 1
+bedroom 8 6 1 1
+bedroom 7 6 1 1
+bedroom 11 5 1 1
+bedroom 10 5 1 1
+bedroom 9 5 1 1
+bedroom 8 5 1 1
+bedroom 7 5 1 1
+bedroom 11 4 1 1
+bedroom 10 4 1 1
+bedroom 9 4 1 1
+bedroom 8 4 1 1
+bedroom 7 4 1 1
+bedroom 11 3 1 1
+bedroom 10 3 1 1
+bedroom 9 3 1 1
+bedroom 8 3 1 1
+bedroom 7 3 1 1
+bedroom 11 2 1 1
+bedroom 10 2 1 1
+bedroom 9 2 1 1
+bedroom 8 2 1 1
+bedroom 7 2 1 1
+bedroom 11 1 1 1
+bedroom 10 1 1 1
+bedroom 9 1 1 1
+bedroom 8 1 1 1
+bedroom 7 1 1 1
+wall 5 11 W
+wall 5 10 W
+wall 11 9 N
+wall 10 9 N
+wall 6 9 N
+wall 5 9 W
+wall 5 9 N
+wall 5 8 W
+wall 4 8 N
+wall 3 8 N
+wall 2 8 N
+wall 1 8 N
+wall 0 8 N
+wall 5 7 W
+wall 7 6 W
+wall 5 6 W
+wall 7 5 W
+wall 5 5 W
+wall 7 4 W
+wall 5 4 W
+wall 7 3 W
+wall 5 3 W
+wall 7 2 W
+wall 5 2 W
+wall 7 1 W
+wall 5 1 W
+rules needs rooms wall toilet line sides view entry doors standing reach chi dining light table loose open sofa tv rug cosy
+picker bed, table, wardrobe, sofa, tv, rug, dining, chest, loveseat, smallrug, roundrug, runner, lamp, plant, shelf, bookcase, unit, armchair, coffee
+needs sleep 2 sit 3 store 2 eat 1
+start 
+answer bed 9 2 1, chest 0 1 0, wardrobe 11 5 1, sofa 2 1 0, tv 2 7 2, dining 0 3 0, table 11 1 0, rug 2 1 1
 
 day 2026-12-22
 room day-2026-12-22
 name The Courtyard Flat
-size 9 8
-bathroom 0 4 2 4
-door 4 7 S in
-door 2 5 W
-door 5 5 W
-door 4 3 S
-window 0 0 W
-window 5 0 N
+size 11 11
+outside 3 0 1 1
+outside 0 10 1 1
+outside 1 10 1 1
+outside 2 10 1 1
+outside 3 10 1 1
+outside 4 10 1 1
+outside 5 10 1 1
+outside 6 10 1 1
+outside 7 10 1 1
+outside 8 10 1 1
+outside 9 10 1 1
+outside 10 10 1 1
+bathroom 2 3 1 1
+bathroom 3 3 1 1
+bathroom 4 3 1 1
+bathroom 2 4 1 1
+bathroom 3 4 1 1
+bathroom 4 4 1 1
+door 5 2 S
+door 4 6 E
+door 7 7 W
+door 7 0 W
+door 5 4 W
+door 6 9 S in
 window 6 0 N
-window 7 0 N
-window 8 0 N
-toilet 0 7 S
-basin 1 7 S
-shower 1 4
-bedroom 0 0 5 4
-wall 4 7 E
-wall 4 6 E
+window 2 0 N
+window 4 0 N
+window 10 2 E
+window 10 3 E
+window 0 3 W
+window 10 4 E
+window 8 9 S
+toilet 2 3 N
+basin 3 3 N
+shower 3 4
+kitchen 9 0 2 1
+bedroom 0 3 1 1
+bedroom 1 3 1 1
+bedroom 0 4 1 1
+bedroom 1 4 1 1
+bedroom 0 5 1 1
+bedroom 1 5 1 1
+bedroom 2 5 1 1
+bedroom 3 5 1 1
+bedroom 4 5 1 1
+bedroom 0 6 1 1
+bedroom 1 6 1 1
+bedroom 2 6 1 1
+bedroom 3 6 1 1
+bedroom 4 6 1 1
+bedroom 0 7 1 1
+bedroom 1 7 1 1
+bedroom 2 7 1 1
+bedroom 3 7 1 1
+bedroom 4 7 1 1
+bedroom 0 8 1 1
+bedroom 1 8 1 1
+bedroom 2 8 1 1
+bedroom 3 8 1 1
+bedroom 4 8 1 1
+bedroom 0 9 1 1
+bedroom 1 9 1 1
+bedroom 2 9 1 1
+bedroom 3 9 1 1
+bedroom 4 9 1 1
+wall 6 0 E
+wall 6 1 E
+wall 0 2 S
+wall 1 2 S
+wall 5 2 S
+wall 6 2 E
+wall 6 2 S
+wall 6 3 E
+wall 7 3 S
+wall 8 3 S
+wall 9 3 S
+wall 10 3 S
+wall 6 4 E
 wall 4 5 E
-wall 4 4 E
-wall 2 4 N
-wall 3 4 N
-wall 4 4 N
-wall 4 3 E
-wall 4 2 E
-wall 4 1 E
-wall 4 0 E
-rules rooms wall toilet line sides view entry doors standing reach chi light table loose open sofa tv rug cosy
-picker loveseat, smallrug, roundrug, runner, lamp, plant, shelf, bookcase, unit
-start bed 3 4 0, table 8 6 1, wardrobe 7 5 0, sofa 0 1 0, tv 3 2 2, rug 2 0 3, chest 5 1 1
-answer bed 1 0 0, chest 3 0 0, wardrobe 4 1 1, sofa 8 0 1, tv 5 0 3, table 0 0 0, rug 0 0 0
+wall 6 5 E
+wall 4 6 E
+wall 6 6 E
+wall 4 7 E
+wall 6 7 E
+wall 4 8 E
+wall 6 8 E
+wall 4 9 E
+wall 6 9 E
+rules needs rooms wall toilet line sides view entry doors standing reach chi dining cook light table loose open sofa tv rug cosy
+picker bed, table, wardrobe, sofa, tv, rug, dining, loveseat, smallrug, roundrug, runner, lamp, plant, shelf, bookcase, chest, unit, armchair, coffee
+needs sleep 2 sit 3 store 2 eat 1
+start 
+answer bed 1 7 2, wardrobe 2 5 0, sofa 8 4 0, tv 9 9 2, dining 8 2 0, table 0 9 0, rug 0 6 0
 
 day 2026-12-23
 room day-2026-12-23
 name The Clockmaker's
-size 10 9
-outside 0 6 2 3
-bathroom 8 0 2 3
-door 6 0 N in
-door 7 1 E
-door 5 1 E
-door 6 3 N
-window 7 8 S
-window 6 8 S
-window 5 8 S
-window 1 0 N
-window 2 7 W
-window 2 8 W
-toilet 9 0 N
-basin 8 0 N
-bedroom 6 3 4 6
-wall 6 0 W
-wall 6 1 W
-wall 6 2 W
-wall 7 2 S
-wall 6 2 S
-wall 6 3 W
-wall 6 4 W
-wall 6 5 W
-wall 6 6 W
-wall 6 7 W
-wall 6 8 W
-rules rooms wall toilet line sides view entry doors standing reach chi light table loose open sofa tv rug cosy
-picker loveseat, smallrug, roundrug, runner, lamp, plant, shelf, bookcase, chest, unit
-start bed 3 0 2, table 5 8 1, wardrobe 6 5 2, sofa 7 7 0, tv 2 3 0, rug 0 2 3
-answer bed 7 4 1, wardrobe 2 0 0, sofa 5 4 1, tv 0 4 3, table 9 3 0, rug 2 4 0
+size 10 12
+outside 6 11 1 1
+outside 3 1 1 1
+outside 2 1 1 1
+outside 1 1 1 1
+outside 0 1 1 1
+outside 9 0 1 1
+outside 8 0 1 1
+outside 7 0 1 1
+outside 6 0 1 1
+outside 5 0 1 1
+outside 4 0 1 1
+outside 3 0 1 1
+outside 2 0 1 1
+outside 1 0 1 1
+outside 0 0 1 1
+bathroom 6 8 1 1
+bathroom 5 8 1 1
+bathroom 6 7 1 1
+bathroom 5 7 1 1
+door 4 9 N
+door 5 1 W
+door 3 6 E
+door 3 11 E
+door 4 7 E
+door 4 1 W in
+window 9 11 E
+window 0 11 S
+window 2 11 S
+window 8 1 N
+window 7 1 N
+window 0 2 W
+toilet 6 8 S
+basin 5 8 S
+bedroom 9 8 1 1
+bedroom 8 8 1 1
+bedroom 7 8 1 1
+bedroom 9 7 1 1
+bedroom 8 7 1 1
+bedroom 7 7 1 1
+bedroom 9 6 1 1
+bedroom 8 6 1 1
+bedroom 7 6 1 1
+bedroom 6 6 1 1
+bedroom 5 6 1 1
+bedroom 9 5 1 1
+bedroom 8 5 1 1
+bedroom 7 5 1 1
+bedroom 6 5 1 1
+bedroom 5 5 1 1
+bedroom 9 4 1 1
+bedroom 8 4 1 1
+bedroom 7 4 1 1
+bedroom 6 4 1 1
+bedroom 5 4 1 1
+bedroom 9 3 1 1
+bedroom 8 3 1 1
+bedroom 7 3 1 1
+bedroom 6 3 1 1
+bedroom 5 3 1 1
+bedroom 9 2 1 1
+bedroom 8 2 1 1
+bedroom 7 2 1 1
+bedroom 6 2 1 1
+bedroom 5 2 1 1
+bedroom 9 1 1 1
+bedroom 8 1 1 1
+bedroom 7 1 1 1
+bedroom 6 1 1 1
+bedroom 5 1 1 1
+wall 4 11 W
+wall 4 10 W
+wall 9 9 N
+wall 8 9 N
+wall 7 9 N
+wall 4 9 W
+wall 4 9 N
+wall 3 9 N
+wall 2 9 N
+wall 1 9 N
+wall 0 9 N
+wall 4 8 W
+wall 4 7 W
+wall 5 6 W
+wall 4 6 W
+wall 5 5 W
+wall 4 5 W
+wall 5 4 W
+wall 4 4 W
+wall 5 3 W
+wall 4 3 W
+wall 5 2 W
+wall 4 2 W
+wall 5 1 W
+rules needs rooms wall toilet line sides view entry doors standing reach chi dining light table loose open sofa tv rug cosy
+picker bed, table, wardrobe, sofa, tv, rug, dining, unit, loveseat, smallrug, roundrug, runner, lamp, plant, shelf, bookcase, chest, armchair, coffee
+needs sleep 2 sit 3 store 2 eat 1
+start 
+answer bed 7 2 1, wardrobe 9 5 1, unit 0 2 0, sofa 0 3 0, tv 0 8 2, dining 1 9 0, table 9 1 0, rug 6 1 1
 
 day 2026-12-24
 room day-2026-12-24
 name The Bakery Flat
-size 11 10
-outside 0 7 2 3
-bathroom 9 0 2 4
-door 7 0 N in
-door 8 1 E
-door 5 2 E
-door 5 5 E
-window 10 6 E
-window 10 5 E
-window 0 0 N
-window 0 2 W
-window 3 0 N
+size 11 12
+outside 3 11 1 1
+outside 0 0 1 1
+outside 1 0 1 1
+outside 4 0 1 1
+outside 5 0 1 1
+outside 6 0 1 1
+outside 7 0 1 1
+outside 8 0 1 1
+outside 9 0 1 1
+outside 10 0 1 1
+bathroom 2 8 1 1
+bathroom 3 8 1 1
+bathroom 4 8 1 1
+bathroom 2 7 1 1
+bathroom 3 7 1 1
+bathroom 4 7 1 1
+bathroom 2 6 1 1
+bathroom 3 6 1 1
+bathroom 4 6 1 1
+door 5 9 N
+door 4 1 E
+door 6 6 W
+door 6 11 W
+door 5 7 W
+door 5 1 N in
 window 2 0 N
-window 1 0 N
-toilet 10 0 N
-basin 9 0 N
-shower 9 3
-kitchen 3 9 3 1
-bedroom 6 4 5 6
-wall 6 0 W
-wall 6 1 W
-wall 6 2 W
-wall 6 3 W
-wall 8 3 S
-wall 7 3 S
-wall 6 3 S
-wall 6 4 W
-wall 6 5 W
-wall 6 6 W
-wall 6 7 W
-wall 6 8 W
-wall 6 9 W
-rules rooms wall toilet line sides view entry doors standing reach chi cook light table loose open sofa tv rug cosy mirror
-picker loveseat, smallrug, roundrug, runner, lamp, plant, shelf, bookcase, unit
-start bed 1 3 2, table 5 4 1, wardrobe 10 5 1, sofa 0 6 0, tv 9 8 2, rug 1 2 2, chest 6 9 0, mirror 6 0 0
-answer bed 8 7 1, chest 0 0 0, wardrobe 4 0 0, sofa 0 3 3, tv 2 3 1, table 10 6 0, mirror 5 3 1, rug 0 3 0
+window 2 0 W
+window 3 0 E
+window 3 0 N
+window 4 11 S
+window 5 11 S
+window 10 8 E
+window 0 8 W
+window 0 7 W
+window 0 6 W
+window 0 1 W
+window 10 7 E
+window 10 6 E
+toilet 2 8 S
+basin 3 8 S
+shower 4 6
+bedroom 0 8 1 1
+bedroom 1 8 1 1
+bedroom 0 7 1 1
+bedroom 1 7 1 1
+bedroom 0 6 1 1
+bedroom 1 6 1 1
+bedroom 0 5 1 1
+bedroom 1 5 1 1
+bedroom 2 5 1 1
+bedroom 3 5 1 1
+bedroom 4 5 1 1
+bedroom 0 4 1 1
+bedroom 1 4 1 1
+bedroom 2 4 1 1
+bedroom 3 4 1 1
+bedroom 4 4 1 1
+bedroom 0 3 1 1
+bedroom 1 3 1 1
+bedroom 2 3 1 1
+bedroom 3 3 1 1
+bedroom 4 3 1 1
+bedroom 0 2 1 1
+bedroom 1 2 1 1
+bedroom 2 2 1 1
+bedroom 3 2 1 1
+bedroom 4 2 1 1
+bedroom 0 1 1 1
+bedroom 1 1 1 1
+bedroom 2 1 1 1
+bedroom 3 1 1 1
+bedroom 4 1 1 1
+bedroom 2 0 1 1
+bedroom 3 0 1 1
+wall 5 11 E
+wall 5 10 E
+wall 0 9 N
+wall 1 9 N
+wall 5 9 E
+wall 5 9 N
+wall 5 8 E
+wall 6 8 N
+wall 7 8 N
+wall 8 8 N
+wall 9 8 N
+wall 10 8 N
+wall 5 7 E
+wall 5 6 E
+wall 4 5 E
+wall 5 5 E
+wall 4 4 E
+wall 5 4 E
+wall 4 3 E
+wall 5 3 E
+wall 4 2 E
+wall 5 2 E
+wall 4 1 E
+wall 5 1 E
+rules needs rooms wall toilet line sides view entry doors standing reach chi dining light table loose open sofa tv rug cosy
+picker bed, table, wardrobe, sofa, tv, rug, dining, loveseat, smallrug, roundrug, runner, lamp, plant, shelf, bookcase, chest, unit, armchair, coffee
+needs sleep 2 sit 3 store 2 eat 1
+start 
+answer bed 2 3 2, wardrobe 0 2 3, sofa 6 1 0, tv 7 7 2, dining 8 3 0, table 1 5 0, rug 1 2 0
 
 day 2026-12-25
 room day-2026-12-25
 name The Signal Box
-size 11 10
-outside 9 8 2 2
-bathroom 0 7 3 3
-door 4 9 S in
-door 3 9 W
-door 5 9 W
-door 4 6 S
-window 0 4 W
-window 0 3 W
-window 0 2 W
-window 0 5 W
-window 10 7 S
-window 6 9 S
-toilet 0 9 S
-basin 1 9 S
-shower 2 7
-kitchen 7 0 3 1
-bedroom 0 0 5 7
-wall 4 9 E
-wall 4 8 E
-wall 4 7 E
-wall 3 7 N
-wall 4 7 N
-wall 4 6 E
-wall 4 5 E
+size 12 12
+outside 6 1 1 1
+outside 7 1 1 1
+outside 8 1 1 1
+outside 9 1 1 1
+outside 10 1 1 1
+outside 11 1 1 1
+outside 0 0 1 1
+outside 1 0 1 1
+outside 2 0 1 1
+outside 3 0 1 1
+outside 4 0 1 1
+outside 5 0 1 1
+outside 6 0 1 1
+outside 7 0 1 1
+outside 8 0 1 1
+outside 9 0 1 1
+outside 10 0 1 1
+outside 11 0 1 1
+bathroom 2 7 1 1
+bathroom 3 7 1 1
+bathroom 4 7 1 1
+bathroom 2 6 1 1
+bathroom 3 6 1 1
+bathroom 4 6 1 1
+bathroom 2 5 1 1
+bathroom 3 5 1 1
+bathroom 4 5 1 1
+door 5 8 N
+door 4 4 E
+door 6 7 W
+door 6 8 W
+door 5 7 W
+door 5 1 N in
+window 3 11 S
+window 11 11 S
+window 3 1 N
+window 4 1 N
+window 6 2 N
+window 7 2 N
+window 9 2 N
+window 10 2 N
+window 11 2 N
+toilet 2 7 S
+basin 3 7 S
+shower 4 5
+kitchen 9 11 2 1
+bedroom 0 7 1 1
+bedroom 1 7 1 1
+bedroom 0 6 1 1
+bedroom 1 6 1 1
+bedroom 0 5 1 1
+bedroom 1 5 1 1
+bedroom 0 4 1 1
+bedroom 1 4 1 1
+bedroom 2 4 1 1
+bedroom 3 4 1 1
+bedroom 4 4 1 1
+bedroom 0 3 1 1
+bedroom 1 3 1 1
+bedroom 2 3 1 1
+bedroom 3 3 1 1
+bedroom 4 3 1 1
+bedroom 0 2 1 1
+bedroom 1 2 1 1
+bedroom 2 2 1 1
+bedroom 3 2 1 1
+bedroom 4 2 1 1
+bedroom 0 1 1 1
+bedroom 1 1 1 1
+bedroom 2 1 1 1
+bedroom 3 1 1 1
+bedroom 4 1 1 1
+wall 5 11 E
+wall 5 10 E
+wall 5 9 E
+wall 0 8 N
+wall 1 8 N
+wall 5 8 E
+wall 5 8 N
+wall 6 8 N
+wall 7 8 N
+wall 8 8 N
+wall 9 8 N
+wall 10 8 N
+wall 11 8 N
+wall 5 7 E
+wall 5 6 E
+wall 5 5 E
 wall 4 4 E
+wall 5 4 E
 wall 4 3 E
+wall 5 3 E
 wall 4 2 E
+wall 5 2 E
 wall 4 1 E
-wall 4 0 E
-rules rooms wall toilet line sides view entry doors standing reach chi cook light table loose open sofa tv rug cosy
-picker loveseat, smallrug, roundrug, runner, lamp, plant, shelf, bookcase, chest, unit
-start bed 9 4 0, table 8 2 1, wardrobe 5 7 3, sofa 6 3 3, tv 2 5 2, rug 0 3 0
-answer bed 1 0 0, wardrobe 4 0 1, sofa 10 2 1, tv 5 2 3, table 0 0 0, rug 0 0 0
+rules needs rooms wall toilet line sides view entry doors standing reach chi dining cook light table loose open sofa tv rug cosy
+picker bed, table, wardrobe, sofa, tv, rug, dining, loveseat, smallrug, roundrug, runner, lamp, plant, shelf, bookcase, chest, unit, armchair, coffee
+needs sleep 2 sit 3 store 2 eat 1
+start 
+answer bed 1 1 0, wardrobe 1 5 1, sofa 0 8 0, tv 0 11 2, dining 7 2 0, table 0 1 0, rug 0 1 0
 
 day 2026-12-26
 room day-2026-12-26
 name The Water Tower
-size 9 8
-bathroom 6 5 3 3
-door 5 7 S in
-door 5 5 E
-door 3 7 E
-door 4 4 S
+size 12 12
+outside 3 0 1 1
+outside 0 11 1 1
+outside 3 11 1 1
+outside 4 11 1 1
+outside 5 11 1 1
+outside 6 11 1 1
+outside 7 11 1 1
+outside 8 11 1 1
+outside 9 11 1 1
+outside 10 11 1 1
+outside 11 11 1 1
+bathroom 1 4 1 1
+bathroom 2 4 1 1
+bathroom 3 4 1 1
+bathroom 1 5 1 1
+bathroom 2 5 1 1
+bathroom 3 5 1 1
+bathroom 1 6 1 1
+bathroom 2 6 1 1
+bathroom 3 6 1 1
+door 4 3 S
+door 3 10 E
+door 6 9 W
+door 6 1 W
+door 4 5 W
+door 5 10 S in
+window 1 11 S
+window 1 11 W
+window 2 11 E
+window 2 11 S
+window 4 0 W
+window 7 0 N
+window 8 0 N
+window 9 0 N
 window 6 0 N
-window 5 0 N
-window 4 0 N
-window 8 3 E
-window 2 7 S
-window 0 5 W
 window 0 4 W
-window 0 3 W
-toilet 8 7 S
-basin 7 7 S
-shower 6 5
-kitchen 1 0 3 1
-bedroom 4 0 5 5
-wall 4 7 W
-wall 4 6 W
-wall 4 5 W
-wall 5 5 N
-wall 4 5 N
-wall 4 4 W
-wall 4 3 W
-wall 4 2 W
-wall 4 1 W
-wall 4 0 W
-rules rooms wall toilet line sides view entry doors standing reach chi cook light table loose open sofa tv rug cosy
-picker loveseat, smallrug, roundrug, runner, lamp, plant, shelf, bookcase
-start bed 2 1 0, table 0 3 1, wardrobe 4 6 2, sofa 1 5 2, tv 5 2 1, rug 4 2 0, unit 6 0 3, chest 4 0 0
-answer bed 6 1 1, chest 0 2 0, wardrobe 3 2 1, unit 0 6 0, sofa 0 5 2, tv 0 3 0, table 8 0 0, rug 4 0 1
+window 0 5 W
+window 0 6 W
+window 0 8 W
+window 11 9 E
+window 11 10 E
+toilet 1 4 N
+basin 2 4 N
+shower 3 6
+bedroom 0 4 1 1
+bedroom 0 5 1 1
+bedroom 0 6 1 1
+bedroom 0 7 1 1
+bedroom 1 7 1 1
+bedroom 2 7 1 1
+bedroom 3 7 1 1
+bedroom 0 8 1 1
+bedroom 1 8 1 1
+bedroom 2 8 1 1
+bedroom 3 8 1 1
+bedroom 0 9 1 1
+bedroom 1 9 1 1
+bedroom 2 9 1 1
+bedroom 3 9 1 1
+bedroom 0 10 1 1
+bedroom 1 10 1 1
+bedroom 2 10 1 1
+bedroom 3 10 1 1
+bedroom 1 11 1 1
+bedroom 2 11 1 1
+wall 5 0 E
+wall 5 1 E
+wall 5 2 E
+wall 6 2 S
+wall 7 2 S
+wall 8 2 S
+wall 9 2 S
+wall 10 2 S
+wall 11 2 S
+wall 0 3 S
+wall 4 3 S
+wall 5 3 E
+wall 5 3 S
+wall 5 4 E
+wall 5 5 E
+wall 5 6 E
+wall 3 7 E
+wall 5 7 E
+wall 3 8 E
+wall 5 8 E
+wall 3 9 E
+wall 5 9 E
+wall 3 10 E
+wall 5 10 E
+rules needs rooms wall toilet line sides view entry doors standing reach chi dining light table loose open sofa tv rug cosy
+picker bed, table, wardrobe, sofa, tv, rug, dining, coffee, loveseat, smallrug, roundrug, runner, lamp, plant, shelf, bookcase, chest, unit, armchair
+needs sleep 2 sit 3 store 2 eat 1
+start 
+answer bed 1 7 0, wardrobe 5 6 1, sofa 0 0 0, tv 0 3 2, dining 7 0 0, coffee 2 1 0, table 3 7 0, rug 0 7 0
 
 day 2026-12-27
 room day-2026-12-27
 name The Bookshop Flat
-size 9 8
-bathroom 0 0 2 4
-door 2 0 N in
-door 2 2 W
-door 4 0 W
-door 4 6 W
+size 10 12
+outside 7 11 1 1
+outside 2 1 1 1
+outside 1 1 1 1
+outside 0 1 1 1
+outside 9 0 1 1
+outside 8 0 1 1
+outside 7 0 1 1
+outside 6 0 1 1
+outside 5 0 1 1
+outside 4 0 1 1
+outside 3 0 1 1
+outside 2 0 1 1
+outside 1 0 1 1
+outside 0 0 1 1
+bathroom 6 7 1 1
+bathroom 5 7 1 1
+bathroom 6 6 1 1
+bathroom 5 6 1 1
+bathroom 6 5 1 1
+bathroom 5 5 1 1
+door 4 8 N
+door 5 1 W
+door 2 6 E
+door 2 9 E
+door 4 5 E
+door 3 1 N in
+window 9 11 S
+window 8 11 S
+window 0 9 W
+window 0 8 W
+window 9 7 E
+window 9 6 E
+window 5 1 N
+window 1 2 N
+window 0 2 N
 window 0 4 W
-window 7 0 N
-window 8 0 N
-window 8 3 E
-window 8 2 E
-window 8 4 E
-toilet 0 0 N
-basin 1 0 N
-shower 1 3
-bedroom 0 4 4 4
-wall 3 0 E
-wall 3 1 E
-wall 3 2 E
-wall 3 3 E
-wall 2 3 S
-wall 3 3 S
-wall 3 4 E
-wall 3 5 E
-wall 3 6 E
-wall 3 7 E
-rules rooms wall toilet line sides view entry doors standing reach chi light table loose open sofa tv rug cosy mirror plant
-picker loveseat, smallrug, roundrug, runner, lamp, shelf, bookcase, chest, unit
-start bed 5 5 0, table 8 1 3, wardrobe 6 0 1, sofa 5 2 0, tv 3 0 3, rug 4 4 3, plant 3 5 1, mirror 2 6 0
-answer bed 1 4 0, wardrobe 5 0 0, sofa 8 5 1, tv 5 5 3, table 0 4 0, plant 7 0 0, mirror 6 7 2, rug 0 4 0
+window 0 3 W
+window 0 2 W
+toilet 6 7 S
+basin 5 7 S
+shower 6 5
+kitchen 0 11 3 1
+bedroom 9 7 1 1
+bedroom 8 7 1 1
+bedroom 7 7 1 1
+bedroom 9 6 1 1
+bedroom 8 6 1 1
+bedroom 7 6 1 1
+bedroom 9 5 1 1
+bedroom 8 5 1 1
+bedroom 7 5 1 1
+bedroom 9 4 1 1
+bedroom 8 4 1 1
+bedroom 7 4 1 1
+bedroom 6 4 1 1
+bedroom 5 4 1 1
+bedroom 9 3 1 1
+bedroom 8 3 1 1
+bedroom 7 3 1 1
+bedroom 6 3 1 1
+bedroom 5 3 1 1
+bedroom 9 2 1 1
+bedroom 8 2 1 1
+bedroom 7 2 1 1
+bedroom 6 2 1 1
+bedroom 5 2 1 1
+bedroom 9 1 1 1
+bedroom 8 1 1 1
+bedroom 7 1 1 1
+bedroom 6 1 1 1
+bedroom 5 1 1 1
+wall 3 11 W
+wall 3 10 W
+wall 3 9 W
+wall 9 8 N
+wall 8 8 N
+wall 7 8 N
+wall 4 8 N
+wall 3 8 W
+wall 3 8 N
+wall 2 8 N
+wall 1 8 N
+wall 0 8 N
+wall 3 7 W
+wall 3 6 W
+wall 3 5 W
+wall 5 4 W
+wall 3 4 W
+wall 5 3 W
+wall 3 3 W
+wall 5 2 W
+wall 3 2 W
+wall 5 1 W
+rules needs rooms wall toilet line sides view entry doors standing reach chi dining cook light table loose open sofa tv rug cosy
+picker bed, table, wardrobe, sofa, tv, rug, dining, coffee, loveseat, smallrug, roundrug, runner, lamp, plant, shelf, bookcase, chest, unit, armchair
+needs sleep 2 sit 3 store 2 eat 1
+start 
+answer bed 7 2 1, wardrobe 4 2 1, sofa 5 8 0, tv 5 11 2, dining 0 3 0, coffee 7 7 0, table 9 1 0, rug 6 1 1
 
 day 2026-12-28
 room day-2026-12-28
 name The Forge
-size 11 10
-bathroom 0 6 2 4
-door 2 9 S in
-door 2 8 W
-door 4 7 W
-door 3 5 S
-window 1 0 N
-window 9 0 N
-window 10 0 N
-window 10 1 E
-toilet 0 9 S
-basin 1 9 S
-shower 1 6
-bedroom 0 0 4 6
-wall 3 9 E
-wall 3 8 E
-wall 3 7 E
-wall 3 6 E
-wall 2 6 N
-wall 3 6 N
-wall 3 5 E
-wall 3 4 E
-wall 3 3 E
-wall 3 2 E
-wall 3 1 E
-wall 3 0 E
-rules rooms wall toilet line sides view entry doors standing reach chi light table loose open sofa tv rug cosy seat desklight apart mirror
-picker loveseat, smallrug, roundrug, runner, lamp, plant, shelf, bookcase, chest, unit
-start bed 8 2 1, table 1 3 0, wardrobe 0 4 3, sofa 5 1 2, tv 2 3 3, rug 5 2 0, desk 2 6 3, mirror 0 0 3
-answer bed 2 0 0, wardrobe 3 3 1, desk 9 2 3, sofa 5 0 0, tv 5 2 2, table 1 0 0, mirror 0 0 0, rug 5 0 1
+size 12 10
+outside 2 9 1 1
+outside 6 1 1 1
+outside 7 1 1 1
+outside 8 1 1 1
+outside 9 1 1 1
+outside 10 1 1 1
+outside 11 1 1 1
+outside 0 0 1 1
+outside 1 0 1 1
+outside 2 0 1 1
+outside 3 0 1 1
+outside 4 0 1 1
+outside 5 0 1 1
+outside 6 0 1 1
+outside 7 0 1 1
+outside 8 0 1 1
+outside 9 0 1 1
+outside 10 0 1 1
+outside 11 0 1 1
+bathroom 2 6 1 1
+bathroom 3 6 1 1
+bathroom 4 6 1 1
+bathroom 2 5 1 1
+bathroom 3 5 1 1
+bathroom 4 5 1 1
+door 5 7 N
+door 4 1 E
+door 6 3 W
+door 6 9 W
+door 5 6 W
+door 5 1 E in
+window 0 9 W
+window 0 8 W
+window 0 7 W
+window 0 9 S
+window 11 7 E
+window 4 1 N
+window 1 1 N
+window 2 1 N
+window 10 2 N
+window 11 2 N
+toilet 2 6 S
+basin 3 6 S
+shower 4 5
+kitchen 9 9 3 1
+bedroom 0 6 1 1
+bedroom 1 6 1 1
+bedroom 0 5 1 1
+bedroom 1 5 1 1
+bedroom 0 4 1 1
+bedroom 1 4 1 1
+bedroom 2 4 1 1
+bedroom 3 4 1 1
+bedroom 4 4 1 1
+bedroom 0 3 1 1
+bedroom 1 3 1 1
+bedroom 2 3 1 1
+bedroom 3 3 1 1
+bedroom 4 3 1 1
+bedroom 0 2 1 1
+bedroom 1 2 1 1
+bedroom 2 2 1 1
+bedroom 3 2 1 1
+bedroom 4 2 1 1
+bedroom 0 1 1 1
+bedroom 1 1 1 1
+bedroom 2 1 1 1
+bedroom 3 1 1 1
+bedroom 4 1 1 1
+wall 5 9 E
+wall 5 8 E
+wall 0 7 N
+wall 1 7 N
+wall 5 7 E
+wall 5 7 N
+wall 6 7 N
+wall 7 7 N
+wall 8 7 N
+wall 9 7 N
+wall 10 7 N
+wall 11 7 N
+wall 5 6 E
+wall 5 5 E
+wall 4 4 E
+wall 5 4 E
+wall 4 3 E
+wall 5 3 E
+wall 4 2 E
+wall 5 2 E
+wall 4 1 E
+rules needs rooms wall toilet line sides view entry doors standing reach chi dining cook light table loose open sofa tv rug cosy
+picker bed, table, wardrobe, sofa, tv, rug, dining, loveseat, smallrug, roundrug, runner, lamp, plant, shelf, bookcase, chest, unit, armchair, coffee
+needs sleep 2 sit 3 store 2 eat 1
+start 
+answer bed 0 2 3, wardrobe 4 3 1, sofa 7 2 0, tv 7 6 2, dining 9 4 0, table 0 1 0, rug 0 1 1
 
 day 2026-12-29
 room day-2026-12-29
 name The Stables
-size 10 9
-bathroom 7 0 3 3
-door 6 0 N in
-door 6 2 E
-door 4 2 E
-door 6 3 N
-window 9 8 S
-window 2 8 S
-window 0 4 W
-window 0 7 W
-window 0 8 W
-toilet 9 0 N
-basin 8 0 N
-shower 7 2
-bedroom 5 3 5 6
-wall 5 0 W
-wall 5 1 W
-wall 5 2 W
-wall 6 2 S
-wall 5 2 S
-wall 5 3 W
-wall 5 4 W
-wall 5 5 W
-wall 5 6 W
-wall 5 7 W
+size 10 12
+outside 7 11 1 1
+outside 4 1 1 1
+outside 3 1 1 1
+outside 2 1 1 1
+outside 1 1 1 1
+outside 0 1 1 1
+outside 9 0 1 1
+outside 8 0 1 1
+outside 7 0 1 1
+outside 6 0 1 1
+outside 5 0 1 1
+outside 4 0 1 1
+outside 3 0 1 1
+outside 2 0 1 1
+outside 1 0 1 1
+outside 0 0 1 1
+bathroom 7 8 1 1
+bathroom 6 8 1 1
+bathroom 7 7 1 1
+bathroom 6 7 1 1
+door 5 9 N
+door 6 2 W
+door 4 3 E
+door 4 9 E
+door 5 7 E
+door 5 1 N in
+window 6 11 S
+window 5 11 S
+window 3 11 S
+window 2 11 S
+window 9 2 E
+window 9 1 E
+window 7 1 N
+window 6 1 N
+window 0 6 W
+window 0 5 W
+toilet 7 8 S
+basin 6 8 S
+kitchen 0 11 2 1
+bedroom 9 8 1 1
+bedroom 8 8 1 1
+bedroom 9 7 1 1
+bedroom 8 7 1 1
+bedroom 9 6 1 1
+bedroom 8 6 1 1
+bedroom 7 6 1 1
+bedroom 6 6 1 1
+bedroom 9 5 1 1
+bedroom 8 5 1 1
+bedroom 7 5 1 1
+bedroom 6 5 1 1
+bedroom 9 4 1 1
+bedroom 8 4 1 1
+bedroom 7 4 1 1
+bedroom 6 4 1 1
+bedroom 9 3 1 1
+bedroom 8 3 1 1
+bedroom 7 3 1 1
+bedroom 6 3 1 1
+bedroom 9 2 1 1
+bedroom 8 2 1 1
+bedroom 7 2 1 1
+bedroom 6 2 1 1
+bedroom 9 1 1 1
+bedroom 8 1 1 1
+bedroom 7 1 1 1
+bedroom 6 1 1 1
+wall 5 11 W
+wall 5 10 W
+wall 9 9 N
+wall 8 9 N
+wall 5 9 W
+wall 5 9 N
 wall 5 8 W
-rules rooms wall toilet line sides view entry doors standing reach chi light table loose open sofa tv rug cosy plant
-picker loveseat, smallrug, roundrug, runner, lamp, shelf, chest, unit
-start bed 2 3 1, table 5 0 2, wardrobe 5 3 1, sofa 2 1 2, tv 1 0 0, rug 0 6 0, bookcase 6 6 2, plant 9 7 3
-answer bed 7 4 1, wardrobe 0 0 0, bookcase 2 0 0, sofa 4 3 1, tv 0 3 3, table 9 3 0, plant 2 6 0, rug 0 3 0
+wall 4 8 N
+wall 3 8 N
+wall 2 8 N
+wall 1 8 N
+wall 0 8 N
+wall 5 7 W
+wall 6 6 W
+wall 5 6 W
+wall 6 5 W
+wall 5 5 W
+wall 6 4 W
+wall 5 4 W
+wall 6 3 W
+wall 5 3 W
+wall 6 2 W
+wall 5 2 W
+wall 6 1 W
+rules needs rooms wall toilet line sides view entry doors standing reach chi dining cook light table loose open sofa tv rug cosy
+picker bed, table, wardrobe, sofa, tv, rug, dining, loveseat, smallrug, roundrug, runner, lamp, plant, shelf, bookcase, chest, unit, armchair, coffee
+needs sleep 2 sit 3 store 2 eat 1
+start 
+answer bed 7 3 1, wardrobe 9 6 1, sofa 0 2 0, tv 0 7 2, dining 2 4 0, table 9 2 0, rug 0 2 1
 
 day 2026-12-30
 room day-2026-12-30
 name The Orangery
-size 9 8
-bathroom 0 4 3 4
-door 4 7 S in
-door 3 6 W
-door 5 5 W
-door 4 3 S
-window 2 0 N
-window 0 0 W
-window 5 0 N
-window 6 0 N
-window 8 3 E
-window 8 2 E
-toilet 0 7 S
-basin 1 7 S
-shower 2 4
-bedroom 0 0 5 4
-wall 4 7 E
-wall 4 6 E
+size 12 12
+outside 3 11 1 1
+outside 0 0 1 1
+outside 1 0 1 1
+outside 2 0 1 1
+outside 3 0 1 1
+outside 4 0 1 1
+outside 5 0 1 1
+outside 6 0 1 1
+outside 7 0 1 1
+outside 8 0 1 1
+outside 9 0 1 1
+outside 10 0 1 1
+outside 11 0 1 1
+bathroom 2 8 1 1
+bathroom 3 8 1 1
+bathroom 4 8 1 1
+bathroom 2 7 1 1
+bathroom 3 7 1 1
+bathroom 4 7 1 1
+bathroom 2 6 1 1
+bathroom 3 6 1 1
+bathroom 4 6 1 1
+door 5 9 N
+door 4 4 E
+door 7 5 W
+door 7 11 W
+door 5 6 W
+door 6 1 N in
+window 4 11 S
+window 11 11 S
+window 0 2 W
+window 0 4 W
+window 11 3 E
+window 9 1 N
+window 10 1 N
+window 11 1 N
+toilet 2 8 S
+basin 3 8 S
+shower 3 6
+bedroom 0 8 1 1
+bedroom 1 8 1 1
+bedroom 0 7 1 1
+bedroom 1 7 1 1
+bedroom 0 6 1 1
+bedroom 1 6 1 1
+bedroom 0 5 1 1
+bedroom 1 5 1 1
+bedroom 2 5 1 1
+bedroom 3 5 1 1
+bedroom 4 5 1 1
+bedroom 0 4 1 1
+bedroom 1 4 1 1
+bedroom 2 4 1 1
+bedroom 3 4 1 1
+bedroom 4 4 1 1
+bedroom 0 3 1 1
+bedroom 1 3 1 1
+bedroom 2 3 1 1
+bedroom 3 3 1 1
+bedroom 4 3 1 1
+bedroom 0 2 1 1
+bedroom 1 2 1 1
+bedroom 2 2 1 1
+bedroom 3 2 1 1
+bedroom 4 2 1 1
+bedroom 0 1 1 1
+bedroom 1 1 1 1
+bedroom 2 1 1 1
+bedroom 3 1 1 1
+bedroom 4 1 1 1
+wall 6 11 E
+wall 6 10 E
+wall 0 9 N
+wall 1 9 N
+wall 5 9 N
+wall 6 9 E
+wall 6 9 N
+wall 6 8 E
+wall 7 8 N
+wall 8 8 N
+wall 9 8 N
+wall 10 8 N
+wall 11 8 N
+wall 6 7 E
+wall 6 6 E
 wall 4 5 E
+wall 6 5 E
 wall 4 4 E
-wall 3 4 N
-wall 4 4 N
+wall 6 4 E
 wall 4 3 E
+wall 6 3 E
 wall 4 2 E
+wall 6 2 E
 wall 4 1 E
-wall 4 0 E
-rules rooms wall toilet line sides view entry doors standing reach chi light table loose open sofa tv rug cosy plant
-picker loveseat, smallrug, roundrug, runner, lamp, shelf, bookcase, chest
-start bed 6 6 1, table 5 1 3, wardrobe 2 0 1, sofa 5 4 0, tv 6 5 0, rug 6 3 1, plant 6 2 0, unit 8 1 1
-answer bed 0 1 3, wardrobe 7 0 0, unit 6 2 0, sofa 6 3 0, tv 6 5 2, table 0 0 0, plant 5 0 0, rug 0 0 1
+wall 6 1 E
+rules needs rooms wall toilet line sides view entry doors standing reach chi dining light table loose open sofa tv rug cosy plant
+picker bed, table, wardrobe, sofa, tv, rug, dining, unit, plant, loveseat, smallrug, roundrug, runner, lamp, shelf, bookcase, chest, armchair, coffee
+needs sleep 2 sit 3 store 2 eat 1
+start 
+answer bed 1 1 0, wardrobe 4 1 1, unit 7 1 0, sofa 7 2 0, tv 8 7 2, dining 9 4 0, table 0 1 0, plant 10 1 0, rug 0 1 0
 
 day 2026-12-31
 room day-2026-12-31
 name The Boat
-size 11 8
-outside 9 6 2 2
-bathroom 0 0 3 3
-door 4 0 N in
-door 3 1 W
-door 5 1 W
-door 5 6 W
-window 0 7 S
-window 10 1 E
-window 7 0 N
-window 8 0 N
+size 10 12
+outside 0 11 1 1
+outside 1 11 1 1
+outside 2 11 1 1
+outside 3 11 1 1
+outside 4 11 1 1
+outside 5 11 1 1
+outside 6 11 1 1
+outside 7 11 1 1
+outside 8 11 1 1
+outside 9 11 1 1
+bathroom 2 3 1 1
+bathroom 3 3 1 1
+bathroom 4 3 1 1
+bathroom 2 4 1 1
+bathroom 3 4 1 1
+bathroom 4 4 1 1
+door 5 2 S
+door 4 9 E
+door 6 3 W
+door 6 0 W
+door 5 4 W
+door 5 10 S in
+window 5 0 N
 window 9 0 N
-window 8 6 E
-toilet 0 0 N
-basin 1 0 N
-shower 2 2
-bedroom 0 3 5 5
-wall 4 0 E
-wall 4 1 E
-wall 4 2 E
-wall 3 2 S
-wall 4 2 S
-wall 4 3 E
-wall 4 4 E
+window 0 10 S
+window 1 10 S
+window 7 10 S
+window 8 10 S
+window 9 10 S
+toilet 2 3 N
+basin 3 3 N
+shower 3 4
+bedroom 0 3 1 1
+bedroom 1 3 1 1
+bedroom 0 4 1 1
+bedroom 1 4 1 1
+bedroom 0 5 1 1
+bedroom 1 5 1 1
+bedroom 2 5 1 1
+bedroom 3 5 1 1
+bedroom 4 5 1 1
+bedroom 0 6 1 1
+bedroom 1 6 1 1
+bedroom 2 6 1 1
+bedroom 3 6 1 1
+bedroom 4 6 1 1
+bedroom 0 7 1 1
+bedroom 1 7 1 1
+bedroom 2 7 1 1
+bedroom 3 7 1 1
+bedroom 4 7 1 1
+bedroom 0 8 1 1
+bedroom 1 8 1 1
+bedroom 2 8 1 1
+bedroom 3 8 1 1
+bedroom 4 8 1 1
+bedroom 0 9 1 1
+bedroom 1 9 1 1
+bedroom 2 9 1 1
+bedroom 3 9 1 1
+bedroom 4 9 1 1
+bedroom 0 10 1 1
+bedroom 1 10 1 1
+bedroom 2 10 1 1
+bedroom 3 10 1 1
+bedroom 4 10 1 1
+wall 5 0 E
+wall 5 1 E
+wall 0 2 S
+wall 1 2 S
+wall 5 2 E
+wall 5 2 S
+wall 6 2 S
+wall 7 2 S
+wall 8 2 S
+wall 9 2 S
+wall 5 3 E
+wall 5 4 E
 wall 4 5 E
+wall 5 5 E
 wall 4 6 E
+wall 5 6 E
 wall 4 7 E
-rules rooms wall toilet line sides view entry doors standing reach chi light table loose open sofa tv rug cosy plant
-picker loveseat, smallrug, roundrug, runner, lamp, shelf, bookcase, chest, unit
-start bed 8 2 3, table 7 1 1, wardrobe 5 5 2, sofa 2 5 0, tv 6 3 2, rug 7 0 2, plant 2 4 0
-answer bed 2 3 0, wardrobe 10 2 1, sofa 5 7 2, tv 6 1 0, table 1 3 0, plant 7 2 0, rug 1 3 0
+wall 5 7 E
+wall 4 8 E
+wall 5 8 E
+wall 4 9 E
+wall 5 9 E
+wall 4 10 E
+wall 5 10 E
+rules needs rooms wall toilet line sides view entry doors standing reach chi dining light table loose open sofa tv rug cosy
+picker bed, table, wardrobe, sofa, tv, rug, dining, loveseat, smallrug, roundrug, runner, lamp, plant, shelf, bookcase, chest, unit, armchair, coffee
+needs sleep 2 sit 3 store 2 eat 1
+start 
+answer bed 0 6 3, wardrobe 0 3 0, sofa 0 0 0, tv 0 2 2, dining 7 0 0, table 0 5 0, rug 0 5 1
 
 day 2027-01-01
 room day-2027-01-01
 name The Old Post Office
-size 11 9
-bathroom 9 0 2 3
-door 8 0 N in
-door 8 2 E
-door 5 0 E
-door 5 7 E
-window 10 5 E
-window 10 4 E
-window 0 0 N
-window 0 3 W
-window 0 4 W
-toilet 10 0 N
-basin 9 0 N
-bedroom 6 3 5 6
-wall 6 0 W
-wall 6 1 W
-wall 6 2 W
-wall 8 2 S
-wall 7 2 S
+size 12 12
+outside 4 0 1 1
+outside 7 10 1 1
+outside 8 10 1 1
+outside 9 10 1 1
+outside 10 10 1 1
+outside 11 10 1 1
+outside 0 11 1 1
+outside 3 11 1 1
+outside 4 11 1 1
+outside 5 11 1 1
+outside 6 11 1 1
+outside 7 11 1 1
+outside 8 11 1 1
+outside 9 11 1 1
+outside 10 11 1 1
+outside 11 11 1 1
+bathroom 3 3 1 1
+bathroom 4 3 1 1
+bathroom 3 4 1 1
+bathroom 4 4 1 1
+bathroom 3 5 1 1
+bathroom 4 5 1 1
+door 6 2 S
+door 4 6 E
+door 7 6 W
+door 7 1 W
+door 5 4 W
+door 6 10 E in
+window 1 11 S
+window 1 11 W
+window 2 11 E
+window 2 11 S
+window 5 0 W
+window 11 0 E
+window 0 5 W
+window 0 6 W
+window 11 3 E
+window 11 4 E
+window 11 5 E
+toilet 3 3 N
+basin 4 3 N
+shower 4 5
+bedroom 0 3 1 1
+bedroom 1 3 1 1
+bedroom 2 3 1 1
+bedroom 0 4 1 1
+bedroom 1 4 1 1
+bedroom 2 4 1 1
+bedroom 0 5 1 1
+bedroom 1 5 1 1
+bedroom 2 5 1 1
+bedroom 0 6 1 1
+bedroom 1 6 1 1
+bedroom 2 6 1 1
+bedroom 3 6 1 1
+bedroom 4 6 1 1
+bedroom 0 7 1 1
+bedroom 1 7 1 1
+bedroom 2 7 1 1
+bedroom 3 7 1 1
+bedroom 4 7 1 1
+bedroom 0 8 1 1
+bedroom 1 8 1 1
+bedroom 2 8 1 1
+bedroom 3 8 1 1
+bedroom 4 8 1 1
+bedroom 0 9 1 1
+bedroom 1 9 1 1
+bedroom 2 9 1 1
+bedroom 3 9 1 1
+bedroom 4 9 1 1
+bedroom 0 10 1 1
+bedroom 1 10 1 1
+bedroom 2 10 1 1
+bedroom 3 10 1 1
+bedroom 4 10 1 1
+bedroom 1 11 1 1
+bedroom 2 11 1 1
+wall 6 0 E
+wall 6 1 E
+wall 0 2 S
+wall 1 2 S
+wall 2 2 S
+wall 5 2 S
+wall 6 2 E
 wall 6 2 S
-wall 6 3 W
-wall 6 4 W
-wall 6 5 W
-wall 6 6 W
-wall 6 7 W
-wall 6 8 W
-rules rooms wall toilet line sides view entry doors standing reach chi light table loose open sofa tv rug cosy mirror
-picker loveseat, smallrug, roundrug, runner, lamp, plant, shelf, bookcase, unit
-start bed 6 5 2, table 4 5 3, wardrobe 0 1 1, sofa 1 2 3, tv 0 6 2, rug 8 4 3, chest 6 0 3, mirror 8 8 3
-answer bed 8 6 1, chest 0 0 0, wardrobe 2 0 0, sofa 0 8 2, tv 0 2 0, table 10 5 0, mirror 4 0 0, rug 0 4 1
+wall 7 2 S
+wall 8 2 S
+wall 9 2 S
+wall 10 2 S
+wall 11 2 S
+wall 6 3 E
+wall 6 4 E
+wall 6 5 E
+wall 4 6 E
+wall 6 6 E
+wall 4 7 E
+wall 6 7 E
+wall 4 8 E
+wall 6 8 E
+wall 4 9 E
+wall 6 9 E
+wall 4 10 E
+rules needs rooms wall toilet line sides view entry doors standing reach chi dining light table loose open sofa tv rug cosy plant
+picker bed, table, wardrobe, sofa, tv, rug, dining, unit, plant, loveseat, smallrug, roundrug, runner, lamp, shelf, bookcase, chest, armchair, coffee
+needs sleep 2 sit 3 store 2 eat 1
+start 
+answer bed 0 7 3, wardrobe 0 3 0, unit 0 0 0, sofa 8 0 0, tv 8 2 2, dining 8 3 0, table 0 6 0, plant 5 0 0, rug 0 6 1
 
 day 2027-01-02
 room day-2027-01-02
 name The Pavilion
-size 9 8
-bathroom 7 0 2 4
-door 5 0 N in
-door 6 3 E
-door 3 1 E
-door 3 7 E
-window 8 7 S
-window 7 7 S
+size 10 11
+outside 0 10 1 1
+outside 1 10 1 1
+outside 2 10 1 1
+outside 3 10 1 1
+outside 4 10 1 1
+outside 5 10 1 1
+outside 6 10 1 1
+outside 7 10 1 1
+outside 8 10 1 1
+outside 9 10 1 1
+bathroom 2 4 1 1
+bathroom 3 4 1 1
+bathroom 4 4 1 1
+bathroom 2 5 1 1
+bathroom 3 5 1 1
+bathroom 4 5 1 1
+door 5 3 S
+door 4 7 E
+door 6 5 W
+door 6 1 W
+door 5 4 W
+door 5 9 S in
+window 2 0 N
+window 0 2 W
 window 0 3 W
-window 0 4 W
-window 0 5 W
-window 3 7 S
-toilet 8 0 N
-basin 7 0 N
-shower 7 3
-bedroom 4 4 5 4
-wall 4 0 W
-wall 4 1 W
-wall 4 2 W
-wall 4 3 W
-wall 6 3 S
+window 9 2 E
+window 1 9 S
+window 2 9 S
+window 3 9 S
+window 9 6 E
+window 9 7 E
+window 7 9 S
+window 8 9 S
+toilet 2 4 N
+basin 3 4 N
+shower 4 5
+kitchen 8 0 2 1
+bedroom 0 4 1 1
+bedroom 1 4 1 1
+bedroom 0 5 1 1
+bedroom 1 5 1 1
+bedroom 0 6 1 1
+bedroom 1 6 1 1
+bedroom 2 6 1 1
+bedroom 3 6 1 1
+bedroom 4 6 1 1
+bedroom 0 7 1 1
+bedroom 1 7 1 1
+bedroom 2 7 1 1
+bedroom 3 7 1 1
+bedroom 4 7 1 1
+bedroom 0 8 1 1
+bedroom 1 8 1 1
+bedroom 2 8 1 1
+bedroom 3 8 1 1
+bedroom 4 8 1 1
+bedroom 0 9 1 1
+bedroom 1 9 1 1
+bedroom 2 9 1 1
+bedroom 3 9 1 1
+bedroom 4 9 1 1
+wall 5 0 E
+wall 5 1 E
+wall 5 2 E
+wall 6 2 S
+wall 7 2 S
+wall 8 2 S
+wall 9 2 S
+wall 0 3 S
+wall 1 3 S
+wall 5 3 E
 wall 5 3 S
-wall 4 3 S
-wall 4 4 W
-wall 4 5 W
-wall 4 6 W
-wall 4 7 W
-rules rooms wall toilet line sides view entry doors standing reach chi light table loose open sofa tv rug cosy
-picker loveseat, smallrug, roundrug, runner, lamp, plant, shelf, bookcase, unit
-start bed 1 2 2, table 0 7 1, wardrobe 6 0 1, sofa 0 3 3, tv 7 5 2, rug 1 0 3, chest 2 6 0
-answer bed 6 5 1, chest 0 0 0, wardrobe 6 0 1, sofa 0 7 2, tv 0 1 0, table 8 4 0, rug 0 3 1
+wall 5 4 E
+wall 5 5 E
+wall 4 6 E
+wall 5 6 E
+wall 4 7 E
+wall 5 7 E
+wall 4 8 E
+wall 5 8 E
+wall 4 9 E
+wall 5 9 E
+rules needs rooms wall toilet line sides view entry doors standing reach chi dining cook light table loose open sofa tv rug cosy
+picker bed, table, wardrobe, sofa, tv, rug, dining, chest, loveseat, smallrug, roundrug, runner, lamp, plant, shelf, bookcase, unit, armchair, coffee
+needs sleep 2 sit 3 store 2 eat 1
+start 
+answer bed 0 7 3, chest 3 7 1, wardrobe 0 4 0, sofa 0 3 2, tv 0 0 0, dining 3 0 0, table 0 6 0, rug 0 0 1
 
 day 2027-01-03
 room day-2027-01-03
 name The Crofter's
-size 10 8
-bathroom 8 5 2 3
-door 6 7 S in
-door 7 6 E
-door 5 6 E
-door 6 4 S
-window 9 3 E
-window 9 2 E
-window 4 0 N
-window 3 0 N
+size 12 10
+outside 3 9 1 1
+outside 6 1 1 1
+outside 7 1 1 1
+outside 8 1 1 1
+outside 9 1 1 1
+outside 10 1 1 1
+outside 11 1 1 1
+outside 0 0 1 1
+outside 1 0 1 1
+outside 5 0 1 1
+outside 6 0 1 1
+outside 7 0 1 1
+outside 8 0 1 1
+outside 9 0 1 1
+outside 10 0 1 1
+outside 11 0 1 1
+bathroom 3 6 1 1
+bathroom 4 6 1 1
+bathroom 3 5 1 1
+bathroom 4 5 1 1
+door 5 7 N
+door 4 3 E
+door 6 4 W
+door 6 9 W
+door 5 6 W
+door 5 1 E in
 window 2 0 N
+window 2 0 W
+window 3 0 N
+window 4 0 E
+window 4 0 N
+window 0 8 W
+window 0 7 W
+window 11 8 E
+window 11 7 E
+window 10 9 S
+window 11 9 S
+window 0 1 W
 window 0 4 W
-window 0 3 W
-window 0 2 W
-toilet 9 7 S
-basin 8 7 S
-bedroom 6 0 4 5
-wall 6 7 W
-wall 6 6 W
-wall 6 5 W
-wall 7 5 N
-wall 6 5 N
-wall 6 4 W
-wall 6 3 W
-wall 6 2 W
-wall 6 1 W
-wall 6 0 W
-rules rooms wall toilet line sides view entry doors standing reach chi light table loose open sofa tv rug cosy
-picker loveseat, smallrug, roundrug, runner, lamp, plant, shelf, bookcase, chest, unit
-start bed 0 2 0, table 8 0 1, wardrobe 4 5 3, sofa 3 3 3, tv 6 5 2, rug 1 2 0
-answer bed 7 0 0, wardrobe 0 0 0, sofa 5 0 1, tv 2 0 3, table 6 0 0, rug 2 0 0
+window 8 2 N
+window 9 2 N
+toilet 3 6 S
+basin 3 5 N
+kitchen 8 9 2 1
+bedroom 0 6 1 1
+bedroom 1 6 1 1
+bedroom 2 6 1 1
+bedroom 0 5 1 1
+bedroom 1 5 1 1
+bedroom 2 5 1 1
+bedroom 0 4 1 1
+bedroom 1 4 1 1
+bedroom 2 4 1 1
+bedroom 3 4 1 1
+bedroom 4 4 1 1
+bedroom 0 3 1 1
+bedroom 1 3 1 1
+bedroom 2 3 1 1
+bedroom 3 3 1 1
+bedroom 4 3 1 1
+bedroom 0 2 1 1
+bedroom 1 2 1 1
+bedroom 2 2 1 1
+bedroom 3 2 1 1
+bedroom 4 2 1 1
+bedroom 0 1 1 1
+bedroom 1 1 1 1
+bedroom 2 1 1 1
+bedroom 3 1 1 1
+bedroom 4 1 1 1
+bedroom 2 0 1 1
+bedroom 3 0 1 1
+bedroom 4 0 1 1
+wall 5 9 E
+wall 5 8 E
+wall 0 7 N
+wall 1 7 N
+wall 2 7 N
+wall 5 7 E
+wall 5 7 N
+wall 5 6 E
+wall 6 6 N
+wall 7 6 N
+wall 8 6 N
+wall 9 6 N
+wall 10 6 N
+wall 11 6 N
+wall 5 5 E
+wall 4 4 E
+wall 5 4 E
+wall 4 3 E
+wall 5 3 E
+wall 4 2 E
+wall 5 2 E
+wall 4 1 E
+rules needs rooms wall toilet line sides view entry doors standing reach chi dining cook light table loose open sofa tv rug cosy
+picker bed, table, wardrobe, sofa, tv, rug, dining, chest, unit, loveseat, smallrug, roundrug, runner, lamp, plant, shelf, bookcase, armchair, coffee
+needs sleep 2 sit 3 store 2 eat 1
+start 
+answer bed 0 2 3, chest 3 2 1, wardrobe 2 5 1, unit 2 0 0, sofa 0 7 0, tv 0 9 2, dining 7 2 0, table 0 1 0, rug 0 1 1
 
 day 2027-01-04
 room day-2027-01-04
 name The Hayloft
-size 11 8
-outside 9 0 2 2
-bathroom 0 5 3 3
-door 3 7 S in
-door 3 6 W
-door 5 5 W
-door 5 3 W
+size 11 12
+outside 2 11 1 1
+outside 6 1 1 1
+outside 7 1 1 1
+outside 8 1 1 1
+outside 9 1 1 1
+outside 10 1 1 1
+outside 2 0 1 1
+outside 3 0 1 1
+outside 4 0 1 1
+outside 5 0 1 1
+outside 6 0 1 1
+outside 7 0 1 1
+outside 8 0 1 1
+outside 9 0 1 1
+outside 10 0 1 1
+bathroom 2 8 1 1
+bathroom 3 8 1 1
+bathroom 4 8 1 1
+bathroom 2 7 1 1
+bathroom 3 7 1 1
+bathroom 4 7 1 1
+bathroom 2 6 1 1
+bathroom 3 6 1 1
+bathroom 4 6 1 1
+door 5 9 N
+door 4 4 E
+door 6 3 W
+door 6 10 W
+door 5 8 W
+door 5 1 N in
+window 0 0 N
 window 0 0 W
-window 9 7 S
-window 10 7 S
-window 5 7 S
-window 8 0 N
-toilet 0 7 S
-basin 1 7 S
-shower 2 5
-bedroom 0 0 5 5
-wall 4 7 E
-wall 4 6 E
+window 1 0 E
+window 1 0 N
+window 0 9 W
+window 0 10 W
+window 8 11 S
+window 9 11 S
+window 0 3 W
+window 0 2 W
+window 0 1 W
+window 9 2 N
+toilet 2 8 S
+basin 3 8 S
+shower 4 6
+bedroom 0 8 1 1
+bedroom 1 8 1 1
+bedroom 0 7 1 1
+bedroom 1 7 1 1
+bedroom 0 6 1 1
+bedroom 1 6 1 1
+bedroom 0 5 1 1
+bedroom 1 5 1 1
+bedroom 2 5 1 1
+bedroom 3 5 1 1
+bedroom 4 5 1 1
+bedroom 0 4 1 1
+bedroom 1 4 1 1
+bedroom 2 4 1 1
+bedroom 3 4 1 1
+bedroom 4 4 1 1
+bedroom 0 3 1 1
+bedroom 1 3 1 1
+bedroom 2 3 1 1
+bedroom 3 3 1 1
+bedroom 4 3 1 1
+bedroom 0 2 1 1
+bedroom 1 2 1 1
+bedroom 2 2 1 1
+bedroom 3 2 1 1
+bedroom 4 2 1 1
+bedroom 0 1 1 1
+bedroom 1 1 1 1
+bedroom 2 1 1 1
+bedroom 3 1 1 1
+bedroom 4 1 1 1
+bedroom 0 0 1 1
+bedroom 1 0 1 1
+wall 5 11 E
+wall 5 10 E
+wall 0 9 N
+wall 1 9 N
+wall 5 9 E
+wall 5 9 N
+wall 6 9 N
+wall 7 9 N
+wall 8 9 N
+wall 9 9 N
+wall 10 9 N
+wall 5 8 E
+wall 5 7 E
+wall 5 6 E
 wall 4 5 E
-wall 3 5 N
-wall 4 5 N
+wall 5 5 E
 wall 4 4 E
+wall 5 4 E
 wall 4 3 E
+wall 5 3 E
 wall 4 2 E
+wall 5 2 E
 wall 4 1 E
-wall 4 0 E
-rules rooms wall toilet line sides view entry doors standing reach chi light table loose open sofa tv rug cosy
-picker loveseat, smallrug, roundrug, runner, lamp, plant, shelf, bookcase, chest, unit
-start bed 7 5 1, table 3 3 3, wardrobe 5 2 0, sofa 2 4 2, tv 8 2 2, rug 1 2 0
-answer bed 1 0 0, wardrobe 5 0 0, sofa 10 2 1, tv 6 2 3, table 0 0 0, rug 0 0 0
+rules needs rooms wall toilet line sides view entry doors standing reach chi dining light table loose open sofa tv rug cosy plant
+picker bed, table, wardrobe, sofa, tv, rug, dining, plant, loveseat, smallrug, roundrug, runner, lamp, shelf, bookcase, chest, unit, armchair, coffee
+needs sleep 2 sit 3 store 2 eat 1
+start 
+answer bed 2 1 0, wardrobe 1 6 1, sofa 0 9 0, tv 0 11 2, dining 7 2 0, table 1 1 0, plant 1 0 0, rug 1 1 0
 
 day 2027-01-05
 room day-2027-01-05
 name The Customs House
-size 10 10
-bathroom 0 7 2 3
-door 2 9 S in
-door 2 9 W
-door 5 7 W
-door 5 5 W
-window 2 0 N
-window 0 4 W
-window 0 3 W
-window 7 0 N
-window 9 2 E
-toilet 0 9 S
-basin 1 9 S
-bedroom 0 0 5 7
-wall 4 9 E
-wall 4 8 E
-wall 4 7 E
-wall 2 7 N
-wall 3 7 N
-wall 4 7 N
-wall 4 6 E
-wall 4 5 E
-wall 4 4 E
-wall 4 3 E
-wall 4 2 E
-wall 4 1 E
-wall 4 0 E
-rules rooms wall toilet line sides view entry doors standing reach chi light table loose open sofa tv rug cosy
-picker loveseat, smallrug, roundrug, runner, lamp, plant, shelf, bookcase, chest, unit
-start bed 6 1 1, table 6 4 3, wardrobe 7 4 1, sofa 4 4 3, tv 6 7 1, rug 1 1 2
-answer bed 3 0 0, wardrobe 0 0 0, sofa 9 3 1, tv 6 3 3, table 2 0 0, rug 6 3 0
+size 11 12
+outside 6 10 1 1
+outside 7 10 1 1
+outside 8 10 1 1
+outside 9 10 1 1
+outside 10 10 1 1
+outside 2 11 1 1
+outside 3 11 1 1
+outside 4 11 1 1
+outside 5 11 1 1
+outside 6 11 1 1
+outside 7 11 1 1
+outside 8 11 1 1
+outside 9 11 1 1
+outside 10 11 1 1
+bathroom 2 4 1 1
+bathroom 3 4 1 1
+bathroom 2 5 1 1
+bathroom 3 5 1 1
+bathroom 2 6 1 1
+bathroom 3 6 1 1
+door 5 3 S
+door 3 10 E
+door 6 4 W
+door 6 3 W
+door 4 5 W
+door 5 10 E in
+window 0 11 S
+window 0 11 W
+window 1 11 E
+window 1 11 S
+window 5 0 N
+window 10 2 E
+window 3 10 S
+window 10 9 E
+window 10 8 E
+toilet 2 4 N
+basin 3 4 N
+shower 3 6
+kitchen 8 0 3 1
+bedroom 0 4 1 1
+bedroom 1 4 1 1
+bedroom 0 5 1 1
+bedroom 1 5 1 1
+bedroom 0 6 1 1
+bedroom 1 6 1 1
+bedroom 0 7 1 1
+bedroom 1 7 1 1
+bedroom 2 7 1 1
+bedroom 3 7 1 1
+bedroom 0 8 1 1
+bedroom 1 8 1 1
+bedroom 2 8 1 1
+bedroom 3 8 1 1
+bedroom 0 9 1 1
+bedroom 1 9 1 1
+bedroom 2 9 1 1
+bedroom 3 9 1 1
+bedroom 0 10 1 1
+bedroom 1 10 1 1
+bedroom 2 10 1 1
+bedroom 3 10 1 1
+bedroom 0 11 1 1
+bedroom 1 11 1 1
+wall 5 0 E
+wall 5 1 E
+wall 5 2 E
+wall 0 3 S
+wall 1 3 S
+wall 4 3 S
+wall 5 3 E
+wall 5 3 S
+wall 6 3 S
+wall 7 3 S
+wall 8 3 S
+wall 9 3 S
+wall 10 3 S
+wall 5 4 E
+wall 5 5 E
+wall 5 6 E
+wall 3 7 E
+wall 5 7 E
+wall 3 8 E
+wall 5 8 E
+wall 3 9 E
+wall 5 9 E
+wall 3 10 E
+rules needs rooms wall toilet line sides view entry doors standing reach chi dining cook light table loose open sofa tv rug cosy
+picker bed, table, wardrobe, sofa, tv, rug, dining, chest, bookcase, loveseat, smallrug, roundrug, runner, lamp, plant, shelf, unit, armchair, coffee
+needs sleep 2 sit 3 store 2 eat 1
+start 
+answer bed 0 8 3, chest 0 0 0, wardrobe 0 4 0, bookcase 2 0 0, sofa 0 1 0, tv 0 3 2, dining 7 2 0, table 0 7 0, rug 0 7 1
 
 day 2027-01-06
 room day-2027-01-06
 name The Dovecote
-size 9 8
-bathroom 6 5 3 3
-door 5 7 S in
-door 5 5 E
-door 3 6 E
-door 3 4 E
-window 8 3 E
-window 8 2 E
-window 8 1 E
+size 10 12
+outside 7 11 1 1
+outside 9 0 1 1
+outside 8 0 1 1
+outside 7 0 1 1
+outside 6 0 1 1
+outside 5 0 1 1
+outside 4 0 1 1
+outside 3 0 1 1
+outside 2 0 1 1
+outside 1 0 1 1
+outside 0 0 1 1
+bathroom 7 8 1 1
+bathroom 6 8 1 1
+bathroom 7 7 1 1
+bathroom 6 7 1 1
+bathroom 7 6 1 1
+bathroom 6 6 1 1
+door 5 9 N
+door 6 5 W
+door 4 6 E
+door 4 10 E
+door 5 8 E
+door 5 1 N in
+window 7 10 S
+window 4 11 S
+window 9 8 E
+window 9 7 E
+window 9 6 E
+window 8 1 N
+window 2 1 N
+window 1 1 N
+window 0 1 N
+window 0 5 W
 window 0 4 W
-window 0 3 W
-window 0 2 W
-window 2 0 N
-window 1 0 N
-window 0 0 N
-toilet 8 7 S
-basin 7 7 S
-shower 6 5
-bedroom 4 0 5 5
-wall 4 7 W
-wall 4 6 W
-wall 4 5 W
-wall 5 5 N
-wall 4 5 N
-wall 4 4 W
-wall 4 3 W
-wall 4 2 W
-wall 4 1 W
-wall 4 0 W
-rules rooms wall toilet line sides view entry doors standing reach chi light table loose open sofa tv rug cosy
-picker loveseat, smallrug, roundrug, runner, lamp, plant, shelf, bookcase
-start bed 0 5 1, table 2 0 0, wardrobe 5 1 2, sofa 0 1 1, tv 3 1 1, rug 0 5 2, unit 1 7 2, chest 6 3 2
-answer bed 4 0 0, chest 0 0 0, wardrobe 7 0 0, unit 0 1 0, sofa 0 2 0, tv 0 4 2, table 6 0 0, rug 0 2 1
+toilet 7 8 S
+basin 7 7 E
+shower 6 6
+bedroom 9 8 1 1
+bedroom 8 8 1 1
+bedroom 9 7 1 1
+bedroom 8 7 1 1
+bedroom 9 6 1 1
+bedroom 8 6 1 1
+bedroom 9 5 1 1
+bedroom 8 5 1 1
+bedroom 7 5 1 1
+bedroom 6 5 1 1
+bedroom 9 4 1 1
+bedroom 8 4 1 1
+bedroom 7 4 1 1
+bedroom 6 4 1 1
+bedroom 9 3 1 1
+bedroom 8 3 1 1
+bedroom 7 3 1 1
+bedroom 6 3 1 1
+bedroom 9 2 1 1
+bedroom 8 2 1 1
+bedroom 7 2 1 1
+bedroom 6 2 1 1
+bedroom 9 1 1 1
+bedroom 8 1 1 1
+bedroom 7 1 1 1
+bedroom 6 1 1 1
+wall 5 11 W
+wall 5 10 W
+wall 9 9 N
+wall 8 9 N
+wall 5 9 W
+wall 5 9 N
+wall 5 8 W
+wall 4 8 N
+wall 3 8 N
+wall 2 8 N
+wall 1 8 N
+wall 0 8 N
+wall 5 7 W
+wall 5 6 W
+wall 6 5 W
+wall 5 5 W
+wall 6 4 W
+wall 5 4 W
+wall 6 3 W
+wall 5 3 W
+wall 6 2 W
+wall 5 2 W
+wall 6 1 W
+wall 5 1 W
+rules needs rooms wall toilet line sides view entry doors standing reach chi dining light table loose open sofa tv rug cosy
+picker bed, table, wardrobe, sofa, tv, rug, dining, loveseat, smallrug, roundrug, runner, lamp, plant, shelf, bookcase, chest, unit, armchair, coffee
+needs sleep 2 sit 3 store 2 eat 1
+start 
+answer bed 7 3 1, wardrobe 6 1 0, sofa 0 8 0, tv 0 11 2, dining 1 1 0, table 9 2 0, rug 7 2 1
 
 day 2027-01-07
 room day-2027-01-07
 name The Toll House
-size 10 10
-outside 8 0 2 2
-bathroom 0 6 2 4
-door 3 9 S in
-door 2 7 W
-door 4 8 W
-door 3 5 S
+size 12 12
+outside 6 1 1 1
+outside 7 1 1 1
+outside 8 1 1 1
+outside 9 1 1 1
+outside 10 1 1 1
+outside 11 1 1 1
+outside 0 0 1 1
+outside 4 0 1 1
+outside 5 0 1 1
+outside 6 0 1 1
+outside 7 0 1 1
+outside 8 0 1 1
+outside 9 0 1 1
+outside 10 0 1 1
+outside 11 0 1 1
+bathroom 2 8 1 1
+bathroom 3 8 1 1
+bathroom 4 8 1 1
+bathroom 2 7 1 1
+bathroom 3 7 1 1
+bathroom 4 7 1 1
+bathroom 2 6 1 1
+bathroom 3 6 1 1
+bathroom 4 6 1 1
+door 5 9 N
+door 4 1 E
+door 6 7 W
+door 6 10 W
+door 5 8 W
+door 5 1 E in
+window 1 0 N
+window 1 0 W
+window 2 0 N
+window 3 0 E
+window 3 0 N
+window 2 11 S
+window 3 11 S
+window 4 11 S
+window 11 8 E
+window 10 11 S
 window 0 1 W
-window 0 0 W
-window 9 7 E
-window 9 6 E
-window 7 0 E
-toilet 0 9 S
-basin 1 9 S
-shower 1 6
-kitchen 8 9 2 1
-bedroom 0 0 4 6
-wall 3 9 E
-wall 3 8 E
-wall 3 7 E
-wall 3 6 E
-wall 2 6 N
-wall 3 6 N
-wall 3 5 E
-wall 3 4 E
-wall 3 3 E
-wall 3 2 E
-wall 3 1 E
-wall 3 0 E
-rules rooms wall toilet line sides view entry doors standing reach chi cook light table loose open sofa tv rug cosy
-picker loveseat, smallrug, roundrug, runner, lamp, plant, shelf, bookcase, chest, unit
-start bed 5 3 1, table 4 6 2, wardrobe 2 4 0, sofa 3 6 3, tv 0 5 2, rug 6 4 3
-answer bed 1 0 0, wardrobe 4 0 0, sofa 9 2 1, tv 5 2 3, table 0 0 0, rug 0 0 0
+window 11 2 N
+toilet 2 8 S
+basin 3 8 S
+shower 4 6
+bedroom 0 8 1 1
+bedroom 1 8 1 1
+bedroom 0 7 1 1
+bedroom 1 7 1 1
+bedroom 0 6 1 1
+bedroom 1 6 1 1
+bedroom 0 5 1 1
+bedroom 1 5 1 1
+bedroom 2 5 1 1
+bedroom 3 5 1 1
+bedroom 4 5 1 1
+bedroom 0 4 1 1
+bedroom 1 4 1 1
+bedroom 2 4 1 1
+bedroom 3 4 1 1
+bedroom 4 4 1 1
+bedroom 0 3 1 1
+bedroom 1 3 1 1
+bedroom 2 3 1 1
+bedroom 3 3 1 1
+bedroom 4 3 1 1
+bedroom 0 2 1 1
+bedroom 1 2 1 1
+bedroom 2 2 1 1
+bedroom 3 2 1 1
+bedroom 4 2 1 1
+bedroom 0 1 1 1
+bedroom 1 1 1 1
+bedroom 2 1 1 1
+bedroom 3 1 1 1
+bedroom 4 1 1 1
+bedroom 1 0 1 1
+bedroom 2 0 1 1
+bedroom 3 0 1 1
+wall 5 11 E
+wall 5 10 E
+wall 0 9 N
+wall 1 9 N
+wall 5 9 E
+wall 5 9 N
+wall 5 8 E
+wall 6 8 N
+wall 7 8 N
+wall 8 8 N
+wall 9 8 N
+wall 10 8 N
+wall 11 8 N
+wall 5 7 E
+wall 5 6 E
+wall 4 5 E
+wall 5 5 E
+wall 4 4 E
+wall 5 4 E
+wall 4 3 E
+wall 5 3 E
+wall 4 2 E
+wall 5 2 E
+wall 4 1 E
+rules needs rooms wall toilet line sides view entry doors standing reach chi dining light table loose open sofa tv rug cosy
+picker bed, table, wardrobe, sofa, tv, rug, dining, unit, loveseat, smallrug, roundrug, runner, lamp, plant, shelf, bookcase, chest, armchair, coffee
+needs sleep 2 sit 3 store 2 eat 1
+start 
+answer bed 2 3 2, wardrobe 1 6 1, unit 1 0 0, sofa 6 2 0, tv 7 7 2, dining 9 3 0, table 1 5 0, rug 1 2 0
 
 day 2027-01-08
 room day-2027-01-08
 name The Ropewalk
-size 11 9
-outside 9 0 2 3
-bathroom 0 6 3 3
-door 4 8 S in
-door 3 7 W
+size 10 11
+outside 2 0 1 1
+outside 5 9 1 1
+outside 6 9 1 1
+outside 7 9 1 1
+outside 8 9 1 1
+outside 9 9 1 1
+outside 0 10 1 1
+outside 1 10 1 1
+outside 2 10 1 1
+outside 3 10 1 1
+outside 4 10 1 1
+outside 5 10 1 1
+outside 6 10 1 1
+outside 7 10 1 1
+outside 8 10 1 1
+outside 9 10 1 1
+bathroom 2 3 1 1
+bathroom 3 3 1 1
+bathroom 2 4 1 1
+bathroom 3 4 1 1
+door 4 2 S
+door 3 9 E
 door 5 6 W
 door 5 2 W
-window 0 2 W
-window 0 1 W
+door 4 3 W
+door 4 9 E in
 window 0 0 W
+window 0 1 W
+window 0 2 W
+window 3 0 N
 window 4 0 N
 window 5 0 N
 window 6 0 N
-window 8 2 E
-window 8 1 E
-window 8 0 N
-toilet 0 8 S
-basin 1 8 S
-shower 2 6
-kitchen 8 8 2 1
-bedroom 0 0 5 6
-wall 4 8 E
-wall 4 7 E
-wall 4 6 E
-wall 3 6 N
-wall 4 6 N
-wall 4 5 E
-wall 4 4 E
-wall 4 3 E
-wall 4 2 E
-wall 4 1 E
+window 0 3 W
+window 0 9 S
+window 9 4 E
+window 9 8 S
+toilet 2 3 N
+basin 2 4 S
+kitchen 7 0 3 1
+bedroom 0 3 1 1
+bedroom 1 3 1 1
+bedroom 0 4 1 1
+bedroom 1 4 1 1
+bedroom 0 5 1 1
+bedroom 1 5 1 1
+bedroom 2 5 1 1
+bedroom 3 5 1 1
+bedroom 0 6 1 1
+bedroom 1 6 1 1
+bedroom 2 6 1 1
+bedroom 3 6 1 1
+bedroom 0 7 1 1
+bedroom 1 7 1 1
+bedroom 2 7 1 1
+bedroom 3 7 1 1
+bedroom 0 8 1 1
+bedroom 1 8 1 1
+bedroom 2 8 1 1
+bedroom 3 8 1 1
+bedroom 0 9 1 1
+bedroom 1 9 1 1
+bedroom 2 9 1 1
+bedroom 3 9 1 1
 wall 4 0 E
-rules rooms wall toilet line sides view entry doors standing reach chi cook light table loose open sofa tv rug cosy
-picker loveseat, smallrug, roundrug, runner, lamp, plant, shelf, bookcase, chest
-start bed 0 3 3, table 1 0 1, wardrobe 10 7 3, sofa 3 0 1, tv 8 4 2, rug 6 0 3, unit 5 0 0
-answer bed 1 0 0, wardrobe 9 3 0, unit 6 0 0, sofa 6 1 0, tv 6 3 2, table 0 0 0, rug 0 0 0
+wall 4 1 E
+wall 0 2 S
+wall 1 2 S
+wall 4 2 E
+wall 4 2 S
+wall 4 3 E
+wall 5 3 S
+wall 6 3 S
+wall 7 3 S
+wall 8 3 S
+wall 9 3 S
+wall 4 4 E
+wall 3 5 E
+wall 4 5 E
+wall 3 6 E
+wall 4 6 E
+wall 3 7 E
+wall 4 7 E
+wall 3 8 E
+wall 4 8 E
+wall 3 9 E
+rules needs rooms wall toilet line sides view entry doors standing reach chi dining cook light table loose open sofa tv rug cosy
+picker bed, table, wardrobe, sofa, tv, rug, dining, bookcase, loveseat, smallrug, roundrug, runner, lamp, plant, shelf, chest, unit, armchair, coffee
+needs sleep 2 sit 3 store 2 eat 1
+start 
+answer bed 0 6 3, wardrobe 1 9 2, bookcase 8 2 0, sofa 5 4 0, tv 6 8 2, dining 7 6 0, table 0 5 0, rug 0 5 1
