@@ -1,6 +1,6 @@
 // Network-first so updates land straight away; falls back to cache when offline.
-const CACHE = 'freecell-1.8.2';
-const FILES = ['./', 'index.html', 'faces.js', 'manifest.webmanifest', 'icon.svg', 'icon-192.png', 'icon-512.png'];
+const CACHE = 'freecell-1.10.0';
+const FILES = ['./', 'index.html', 'faces.js', 'lang.js', 'manifest.webmanifest', 'icon.svg', 'icon-192.png', 'icon-512.png'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting()));
